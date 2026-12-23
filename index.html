@@ -35,9 +35,9 @@ main{display:flex;flex-direction:column;gap:18px}
 .nav h1{font:700 34px/1.1 var(--f);letter-spacing:-.6px;margin:0}
 .mon{display:flex;align-items:center;background:var(--card);border-radius:999px;padding:2px}
 .mon button{width:34px;height:34px;border-radius:50%;color:var(--tint);font-size:22px;line-height:1;display:grid;place-items:center}
-.mon b{font-weight:600;font-size:15px;min-width:78px;text-align:center;text-transform:capitalize;white-space:nowrap}
+.mon b{font-weight:600;font-size:15px;min-width:78px;text-align:center;white-space:nowrap}
 .mon .mf{display:none}
-@media (min-width:420px){.mon b{min-width:108px}.mon .mf{display:inline}.mon .ms{display:none}}
+@media (min-width:430px){.mon b{min-width:108px}.mon .mf{display:inline}.mon .ms{display:none}}
 .card{background:var(--card);border-radius:20px;padding:16px}
 .sect{display:flex;flex-direction:column;gap:8px}
 .sect>h2{font:600 13px/1.2 var(--f);color:var(--muted);text-transform:uppercase;letter-spacing:.02em;margin:0 14px}
@@ -127,12 +127,12 @@ main{display:flex;flex-direction:column;gap:18px}
 .panel .btn.ghost{background:#e3e3e8}
 .muted{color:var(--muted)}.small{font-size:13px}
 .dock{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 10px);z-index:10;display:flex;justify-content:center;pointer-events:none}
-.dock>div{pointer-events:auto;display:flex;gap:10px;align-items:center;width:min(528px,calc(100% - 28px))}
-.tabbar{flex:1;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border-radius:30px;padding:5px;box-shadow:0 8px 28px rgba(0,0,0,.14),0 0 0 .5px rgba(0,0,0,.08)}
-.tabbar button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px 6px;border-radius:25px;font-size:10.5px;font-weight:500;color:#77777d;text-align:center;position:relative}
+.dock>div{pointer-events:auto;display:flex;gap:8px;align-items:center;width:min(528px,calc(100% - 28px))}
+.tabbar{flex:1;min-width:0;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border-radius:30px;padding:5px;box-shadow:0 8px 28px rgba(0,0,0,.14),0 0 0 .5px rgba(0,0,0,.08)}
+.tabbar button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 0 6px;border-radius:25px;font-size:10px;letter-spacing:-.1px;font-weight:500;min-width:0;color:#77777d;text-align:center;position:relative}
 .tabbar button[aria-current="page"]{color:var(--tint);background:rgba(0,122,255,.1)}
 .tabbar svg{width:24px;height:24px}
-.plus{width:58px;height:58px;border-radius:50%;background:var(--tint);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,122,255,.38);flex:none}
+.plus{width:54px;height:54px;border-radius:50%;background:var(--tint);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,122,255,.38);flex:none}
 .plus svg{width:26px;height:26px}
 #toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 92px);transform:translateX(-50%);z-index:30;background:rgba(28,28,30,.92);color:#fff;padding:11px 16px;border-radius:16px;font-size:14.5px;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100% - 32px)}
 #toast[hidden]{display:none}
@@ -161,6 +161,30 @@ main{display:flex;flex-direction:column;gap:18px}
 .steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px}
 .out{white-space:pre-wrap}
 a{color:var(--tint)}
+.cta.alt{background:var(--card);color:var(--ink)}.cta.alt .tile{background:var(--good)}.cta.alt .chev{color:#c4c4c9}.cta.alt small{color:var(--muted);opacity:1}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.bar.big{height:10px;border-radius:5px;margin-top:10px}.bar.big i{border-radius:5px;background:var(--good)}
+.cyc{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 0 14px}
+.cyc h2{font:700 20px/1.2 var(--f);letter-spacing:-.3px;margin:0}
+.cyc span{display:flex;background:var(--card);border-radius:999px;padding:2px;flex:none}
+.cyc button{width:34px;height:34px;border-radius:50%;color:var(--tint);font-size:22px;line-height:1;display:grid;place-items:center}
+.cyc button[disabled]{opacity:.28}
+.rowi.tk{grid-template-columns:32px 1fr auto}
+.ck{width:26px;height:26px;border-radius:50%;border:2px solid #c7c7cc;display:grid;place-items:center;color:#fff;margin:0 3px}
+.ck svg{width:16px;height:16px;stroke-width:2.6}
+.ck.on{background:var(--good);border-color:var(--good)}
+.ck.auto{border-color:var(--good);color:var(--good-ink)}
+.rowi.tk.done .t b,.rowi.tk.done .v{color:var(--muted)}
+.tile.qn{background:var(--fill);color:var(--ink2);width:32px;height:32px;font-size:14px}
+.tile.qn.first{background:var(--crit);color:#fff}
+.rowi.sel{background:var(--tint-soft)}
+.rowi .v small .pos,.rowi .v .pos{font-size:13px}
+.lab2{font-size:13px;color:var(--muted);margin:2px 2px -6px}
+.catbtn.on{box-shadow:inset 0 0 0 2px var(--tint);background:var(--tint-soft)}
+.set .btn.sm{min-height:34px}
+.panel>*{flex-shrink:0}
+.catrow .top .num{white-space:nowrap}
+.row.r3>.btn{flex:1 1 90px;padding:0 8px}
 </style>
 </head>
 <body>
@@ -192,21 +216,68 @@ const monthLabel = m => MN[+m.slice(5) - 1] + ' ' + m.slice(0, 4);
 const dayLabel = d => (+d.slice(8)) + ' ' + MG[+d.slice(5, 7) - 1];
 const shiftMonth = (m, k) => { let y = +m.slice(0, 4), mo = +m.slice(5) + k; while (mo < 1) { mo += 12; y--; } while (mo > 12) { mo -= 12; y++; } return y + '-' + pad(mo); };
 const daysIn = m => new Date(+m.slice(0, 4), +m.slice(5), 0).getDate();
+const addDays = (d, n) => iso(new Date(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10) + n));
+const dayDiff = (a, b) => Math.round((Date.UTC(+b.slice(0, 4), +b.slice(5, 7) - 1, +b.slice(8, 10)) - Date.UTC(+a.slice(0, 4), +a.slice(5, 7) - 1, +a.slice(8, 10))) / 864e5);
 
 /* ---------- состояние ---------- */
-const DEF_CATS = [['food','Продукты','exp'],['cafe','Кафе и доставка','exp'],['transport','Транспорт и такси','exp'],['auto','Авто','exp'],['home','Жильё и коммуналка','exp',1],['telecom','Связь и интернет','exp',1],['health','Здоровье','exp'],['shop','Покупки','exp'],['fun','Развлечения','exp'],['subs','Подписки','exp',1],['edu','Обучение','exp'],['gifts','Подарки и близкие','exp'],['loans','Кредиты','exp'],['fees','Комиссии и штрафы','exp'],['other','Другое','exp'],['salary','Зарплата','inc'],['cashback','Кэшбэк и проценты','inc'],['income','Прочий доход','inc'],['refund','Возвраты','inc'],['invest','Инвестиции и накопления','sav'],['transfer','Перевод себе','tr']].map(a => a[3] ? {id: a[0], n: a[1], k: a[2], f: 1} : {id: a[0], n: a[1], k: a[2]});
+const DEF_CATS = [
+  ['food','Продукты','exp'],['cafe','Кафе и рестораны','exp'],['delivery','Доставка еды','exp'],['coffee','Кофе и перекусы','exp'],
+  ['taxi','Такси','exp'],['transport','Транспорт','exp'],['fuel','Бензин','exp'],['auto','Авто: сервис и мойка','exp'],['carloan','Автокредит','exp',1],
+  ['home','Жильё и коммуналка','exp',1],['telecom','Связь и интернет','exp',1],['subs','Подписки и сервисы','exp',1],
+  ['health','Здоровье и аптека','exp'],['sport','Спорт и фитнес','exp'],['beauty','Красота и стрижка','exp'],
+  ['clothes','Одежда и обувь','exp'],['shop','Покупки и маркетплейсы','exp'],['tech','Техника и гаджеты','exp'],['house','Дом и быт','exp'],
+  ['fun','Развлечения','exp'],['travel','Путешествия','exp'],['edu','Обучение','exp'],
+  ['gifts','Подарки','exp'],['family','Семья и близкие','exp'],['debts','Возврат долгов','exp'],['charity','Помощь и благотворительность','exp'],
+  ['loans','Кредиты и рассрочки','exp'],['fees','Комиссии и штрафы','exp'],['cashout','Снятие наличных','exp'],['other','Другое','exp'],
+  ['salary','Зарплата','inc'],['bonus','Премия и аванс','inc'],['side','Подработка','inc'],['cashback','Кэшбэк и проценты','inc'],['giftin','Переводы от близких','inc'],['debtin','Вернули долг','inc'],['refund','Возвраты','inc'],['income','Прочий доход','inc'],
+  ['otbasy','Отбасы банк','sav'],['cushion','Подушка и резерв','sav'],['deposit','Депозит','sav'],['invest','Инвестиции','sav'],
+  ['transfer','Перевод себе','tr']
+].map(a => a[3] ? {id: a[0], n: a[1], k: a[2], f: 1} : {id: a[0], n: a[1], k: a[2]});
+const OLD_NAMES = {cafe: 'Кафе и доставка', transport: 'Транспорт и такси', auto: 'Авто', health: 'Здоровье', shop: 'Покупки', subs: 'Подписки', gifts: 'Подарки и близкие', loans: 'Кредиты', invest: 'Инвестиции и накопления'};
 const CLS = [['dep','Депозиты и кэш','--s1'],['bond','Облигации','--s3'],['etf','Фонды (ETF)','--s2'],['stock','Акции','--s4'],['other','Другое','--s5']];
-const defSettings = () => ({v: 1, income: [], loans: [], cats: clone(DEF_CATS), accounts: [{id:'kaspi',n:'Kaspi Gold'},{id:'forte',n:'Forte'},{id:'cash',n:'Наличные'}], investPlan: 0, usd: 459.1, depositRate: 17.5, cushion: 0, finnhub: '', onboarded: false});
+const defDebt = () => ({reserve: null, cushion: 0, oneoff: [], rules: [], done: {}, cyc: {}, base: null});
+const defSettings = () => ({v: 2, income: [], loans: [], fixed: [], cats: clone(DEF_CATS), accounts: [{id:'kaspi',n:'Kaspi Gold'},{id:'forte',n:'Forte'},{id:'cash',n:'Наличные'}], investPlan: 0, payday: 1, living: 0, planFrom: null, debt: defDebt(), usd: 459.1, depositRate: 17.5, cushion: 0, finnhub: '', onboarded: false});
 const defPf = () => ({v: 1, trades: [], prices: {}, targets: {dep: 50, bond: 30, etf: 20, stock: 0, other: 0}, q: {}, snaps: []});
-const normSettings = s => { const d = defSettings(); s = Object.assign(d, s || {}); if (!Array.isArray(s.cats) || !s.cats.length) s.cats = clone(DEF_CATS); for (const k of ['income','loans','accounts']) if (!Array.isArray(s[k])) s[k] = d[k]; return s; };
+// Версия 2 добавила категории: у прежних пользователей недостающие вставляются, свои категории и лимиты сохраняются.
+function migrateCats(cats) {
+  const have = {}, out = []; for (const c of cats) have[c.id] = c;
+  const custom = cats.filter(c => !DEF_CATS.some(d => d.id === c.id));
+  for (const d of DEF_CATS) {
+    if (d.id === 'other') out.push(...custom.filter(c => c.k === 'exp'));
+    const c = have[d.id]; if (c && OLD_NAMES[d.id] === c.n) c.n = d.n;
+    out.push(c || clone(d));
+  }
+  return out.concat(custom.filter(c => c.k !== 'exp'));
+}
+const normLoan = l => { l = Object.assign({id: uid(), n: 'Кредит', pay: 0, bal: null, rate: null}, l || {}); if (!Array.isArray(l.hist)) l.hist = []; return l; };
+const normDebt = d => { d = Object.assign(defDebt(), d && typeof d === 'object' ? d : {}); for (const k of ['oneoff', 'rules']) if (!Array.isArray(d[k])) d[k] = []; for (const k of ['done', 'cyc']) if (!d[k] || typeof d[k] !== 'object') d[k] = {}; return d; };
+const normSettings = s => {
+  const d = defSettings(), old = s && (+s.v || 1) < 2; s = Object.assign(d, s || {});
+  if (!Array.isArray(s.cats) || !s.cats.length) s.cats = clone(DEF_CATS); else if (old) s.cats = migrateCats(s.cats);
+  for (const k of ['income', 'loans', 'accounts', 'fixed']) if (!Array.isArray(s[k])) s[k] = d[k];
+  s.loans = s.loans.map(normLoan); s.debt = normDebt(s.debt); s.v = 2; return s;
+};
 const normPf = p => { const d = defPf(); p = Object.assign(d, p || {}); if (!Array.isArray(p.trades)) p.trades = []; p.prices = p.prices || {}; p.q = p.q || {}; if (!Array.isArray(p.snaps)) p.snaps = []; p.targets = Object.assign(defPf().targets, p.targets || {}); return p; };
-const S = {ready: false, mode: 'loading', months: {}, settings: defSettings(), rules: {map: {}}, pf: defPf(), tab: 'overview', month: ym(today()), q: '', filter: 'all', catFilter: null, undo: null, ai: false, dl: null, slow: false, saveErr: null, remember: true, applyAll: true, sel: null};
+const S = {ready: false, mode: 'loading', months: {}, settings: defSettings(), rules: {map: {}}, pf: defPf(), tab: 'overview', month: ym(today()), q: '', filter: 'all', catFilter: null, accFilter: null, cyc: null, undo: null, ai: false, dl: null, slow: false, saveErr: null, remember: true, applyAll: true, sel: null, pfTab: 'pos', triage: false};
 const cat = id => S.settings.cats.find(c => c.id === id);
 const catName = id => { const c = cat(id); return c ? c.n : 'Без категории'; };
 const accName = id => { const a = S.settings.accounts.find(a => a.id === id); return a ? a.n : ''; };
 
-
-Object.assign(S, {pfTab: 'pos', triage: false});
+/* Расчётный период. День зарплаты 1 означает календарный месяц; иначе период идёт от зарплаты до зарплаты
+   и называется по месяцу, в котором начался: «2026-12» при зарплате 25-го — это 25 декабря … 24 января. */
+const payday = () => { const p = Math.round(+S.settings.payday || 1); return p >= 2 && p <= 28 ? p : 1; };
+const periodOf = d => { const m = ym(d); return +d.slice(8, 10) < payday() ? shiftMonth(m, -1) : m; };
+const curPeriod = () => periodOf(today());
+const pStart = id => id + '-' + pad(payday());
+const pEnd = id => addDays(pStart(shiftMonth(id, 1)), -1);
+const pDays = id => dayDiff(pStart(id), pEnd(id)) + 1;
+const shortDay = d => (+d.slice(8, 10)) + ' ' + MS[+d.slice(5, 7) - 1];
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const periodLabel = id => payday() > 1 ? shortDay(pStart(id)) + ' – ' + shortDay(pEnd(id)) : cap(monthLabel(id));
+const periodShort = id => payday() > 1 ? 'с ' + shortDay(pStart(id)) : cap(MS[+id.slice(5) - 1]) + ' ' + id.slice(0, 4);
+const periodWord = () => payday() > 1 ? 'периода' : 'месяца';
+// Зарплата, пришедшая на несколько дней раньше срока, относится к периоду, который она оплачивает.
+const txPeriod = t => { let p = periodOf(t.d); if (payday() > 1 && t.a > 0 && t.c === 'salary') { const nx = shiftMonth(p, 1), gap = dayDiff(t.d, pStart(nx)); if (gap > 0 && gap <= 5) p = nx; } return p; };
 
 /* ---------- хранилище: IndexedDB на устройстве ---------- */
 const LS = 'tenge-pult-v1';
@@ -225,11 +296,11 @@ const Store = {
     try { idb.db = await idb.open(); raw = await idb.get('state'); } catch (e) { idb.db = null; }
     if (!raw) { try { raw = JSON.parse(localStorage.getItem(LS) || 'null'); } catch (e) {} }
     if (raw) { S.months = raw.months || {}; S.settings = normSettings(raw.settings); S.rules = raw.rules && raw.rules.map ? raw.rules : {map: {}}; S.pf = normPf(raw.pf); }
-    S.mode = 'local'; S.ready = true;
+    S.month = curPeriod(); S.mode = 'local'; S.ready = true;
     try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
     afterLoad(); render();
   },
-  save(path) { this.dirty = true; clearTimeout(this.t); this.t = setTimeout(() => this.flush(), 250); if (path === 'meta/portfolio') setTimeout(snapshot, 0); },
+  save(path) { this.dirty = true; if (path === 'meta/settings') simReset(); clearTimeout(this.t); this.t = setTimeout(() => this.flush(), 250); if (path === 'meta/portfolio') setTimeout(snapshot, 0); },
   async flush() {
     clearTimeout(this.t); if (!this.dirty) return;
     const data = {v: 1, at: Date.now(), months: S.months, settings: S.settings, rules: S.rules, pf: S.pf};
@@ -241,13 +312,14 @@ function paintSync() {}
 function afterLoad() {
   const h = (location.hash || '').slice(1);
   if (TABS.some(t => t[0] === h)) S.tab = h;
-  snapshot();
+  snapshot(); S.curSeen = curPeriod(); if (planOn()) freezeCycle(curPeriod());
   if (!S.settings.onboarded && !allTx().length && !S.settings.income.length) setTimeout(onboard, 300); else autoQuotes();
 }
 
 /* ---------- операции ---------- */
-function monthTx(m) { const t = (S.months[m] || {}).tx || {}; return Object.keys(t).map(id => Object.assign({id}, t[id])); }
-function allTx() { let out = []; for (const m in S.months) out = out.concat(monthTx(m)); return out; }
+function rawTx(m) { const t = (S.months[m] || {}).tx || {}; return Object.keys(t).map(id => Object.assign({id}, t[id])); }
+function monthTx(p) { return payday() === 1 ? rawTx(p) : rawTx(shiftMonth(p, -1)).concat(rawTx(p), rawTx(shiftMonth(p, 1))).filter(t => txPeriod(t) === p); }
+function allTx() { let out = []; for (const m in S.months) out = out.concat(rawTx(m)); return out; }
 function putTx(t, oldMonth) {
   const m = ym(t.d), id = t.id || uid(), body = Object.assign({}, t); delete body.id;
   if (oldMonth && oldMonth !== m && S.months[oldMonth]) { delete S.months[oldMonth].tx[id]; Store.save('months/' + oldMonth); }
@@ -258,37 +330,150 @@ function delTx(id, m) { if (S.months[m] && S.months[m].tx[id]) { delete S.months
 const inboxCount = () => allTx().filter(t => t.s === 'new').length;
 const kindOf = t => { const c = t.c && cat(t.c); return c ? c.k : null; };
 function stats(m) {
-  const r = {inc: 0, exp: 0, sav: 0, loans: 0, by: {}, n: 0, un: 0};
+  const r = {inc: 0, exp: 0, sav: 0, loans: 0, by: {}, incBy: {}, savBy: {}, acc: {}, n: 0, un: 0};
   for (const t of monthTx(m)) {
     r.n++; if (t.s === 'new') r.un++;
     const k = kindOf(t);
     if (k === 'tr') continue;
-    if (k === 'sav') { r.sav -= t.a; continue; }
-    if (t.a < 0 || k === 'exp') { const c = t.c || 'none'; r.exp -= t.a; r.by[c] = (r.by[c] || 0) - t.a; if (c === 'loans') r.loans -= t.a; }
-    else r.inc += t.a;
+    const a = r.acc[t.acc || ''] = r.acc[t.acc || ''] || {inc: 0, exp: 0};
+    if (k === 'sav') { r.sav -= t.a; r.savBy[t.c] = (r.savBy[t.c] || 0) - t.a; if (t.a < 0) a.exp -= t.a; else a.inc += t.a; continue; }
+    if (t.a < 0 || k === 'exp') { const c = t.c || 'none'; r.exp -= t.a; r.by[c] = (r.by[c] || 0) - t.a; if (c === 'loans') r.loans -= t.a; a.exp -= t.a; }
+    else { const c = t.c || 'none'; r.inc += t.a; r.incBy[c] = (r.incBy[c] || 0) + t.a; a.inc += t.a; }
   }
   return r;
 }
+
+/* ---------- кредиты: очередь и расчёт по зарплатам ---------- */
+const loanById = id => S.settings.loans.find(l => l.id === id);
+const isActive = l => !l.closed && (l.bal == null || +l.bal > 0.5);
+const loanR = l => Math.pow(1 + (+l.rate || 0) / 100, 1 / 12) - 1;
+const bankOf = l => l.bank || 'Кредиты';
+// В очереди досрочного погашения: место задано вручную (0 — только по графику) либо ставка выше доходности депозита.
+const inQueue = l => l.bal != null && (l.q == null || l.q === '' ? +l.rate > (+S.settings.depositRate || 0) + 1 : +l.q > 0);
+const queue = list => list.filter(inQueue).sort((a, b) => ((+a.q || 999) - (+b.q || 999)) || ((+b.rate || 0) - (+a.rate || 0)));
+// Дата платежа по кредиту в периоде: первый день с нужным числом начиная с дня зарплаты.
+function dueDate(l, p) {
+  const day = +l.due || 0, st = pStart(p); if (!day) return st;
+  let m = ym(st), d = m + '-' + pad(Math.min(day, daysIn(m)));
+  if (d < st) { m = shiftMonth(m, 1); d = m + '-' + pad(Math.min(day, daysIn(m))); }
+  return d;
+}
+const round2 = v => Math.round(v * 100) / 100;
+let SIMC = null, SIMB = null;
+/* Проигрывает план вперёд по периодам. В каждом: проценты и платёж по графику по каждому кредиту, затем резерв,
+   затем всё свободное сверх суммы «на жизнь» уходит досрочно в первый кредит очереди. noExtra — только график. */
+function debtSim(noExtra) {
+  if (noExtra ? SIMB : SIMC) return noExtra ? SIMB : SIMC;
+  const s = S.settings, D = s.debt, p0 = curPeriod(), td = today();
+  const inc = s.income.reduce((a, i) => a + (+i.a || 0), 0), fixed = s.fixed.reduce((a, f) => a + (+f.a || 0), 0), living = +s.living || 0, inv = +s.investPlan || 0;
+  const L = s.loans.filter(isActive).map(l => ({l, id: l.id, inf: l.bal == null, bal: +l.bal || 0, pay: +l.pay || 0, r: loanR(l), bank: bankOf(l), asof: l.asof || td, fresh: true}));
+  const Q = queue(L.map(x => x.l)).map(l => L.find(x => x.id === l.id)), rows = [], ends = {};
+  let interest = 0, cushion = +D.cushion || 0, qEnd = null;
+  for (let k = 0; k < 72; k++) {
+    const p = shiftMonth(p0, k), done = D.done[p] || {}, frozen = D.cyc[p], full = {};
+    for (const x of L) {
+      if (!x.inf && x.bal <= 0.5) continue;
+      const due = dueDate(x.l, p);
+      if (x.l.first && x.l.first > due) continue;                                // первый платёж ещё впереди
+      if (x.inf) { full[x.bank] = (full[x.bank] || 0) + x.pay; continue; }       // остаток неизвестен: только платёж
+      if (done['s:' + x.bank]) continue;                                         // отмечено оплаченным, остаток уже уменьшен
+      if (x.fresh && x.asof >= due) { full[x.bank] = (full[x.bank] || 0) + x.pay; continue; } // остаток новее даты платежа
+      const months = x.fresh ? Math.max(0, Math.min(3, dayDiff(x.asof, due) / 30)) : 1; x.fresh = false;
+      const i = x.bal * (Math.pow(1 + x.r, months) - 1); interest += i; x.bal += i;
+      let pay = x.pay > 0 ? Math.min(x.pay, x.bal) : 0; if (x.bal - pay <= x.pay * 0.03) pay = x.bal; x.bal -= pay; full[x.bank] = (full[x.bank] || 0) + pay;
+      if (x.bal <= 0.5 && !ends[x.id]) ends[x.id] = p;
+    }
+    for (const key in done) if (key.slice(0, 2) === 's:') full[key.slice(2)] = (full[key.slice(2)] || 0) + (+done[key].a || 0);
+    const sched = frozen ? frozen.sched : full, schedTotal = Object.keys(sched).reduce((a, b) => a + sched[b], 0);
+    const one = D.oneoff.reduce((a, o) => a + (o.p === p ? +o.a || 0 : 0), 0), pre = inc - fixed - inv - one - schedTotal;
+    const open = Q.some(x => x.bal > 0.5), R = D.reserve, targets = [];
+    let reserve = 0, extra = 0;
+    if (living > 0 && (!s.planFrom || p >= s.planFrom)) {
+      const room = pre - living;
+      if (done.r) reserve = +done.r.a || 0;
+      else if (open && R && +R.a > 0 && cushion < (+R.goal || 0) && room > 0 && (!R.from || p >= R.from)) reserve = Math.min(+R.a, R.goal - cushion, room);
+      if (done.e) extra = +done.e.a || 0; else if (open) extra = Math.max(0, room - reserve);
+    }
+    if (noExtra) { reserve = 0; extra = 0; }
+    else if (done.e) { for (const t of done.e.t || []) targets.push(t); }
+    else {
+      let rest = extra;
+      for (const x of Q) { if (rest <= 0.5) break; if (x.bal <= 0.5) continue; const a = Math.min(rest, x.bal); x.bal -= a; rest -= a; targets.push({id: x.id, n: x.l.n, a, closed: x.bal <= 0.5}); if (x.bal <= 0.5 && !ends[x.id]) ends[x.id] = p; }
+      extra -= rest;
+    }
+    if (!done.r) cushion += reserve;
+    const expLeft = Q.reduce((a, x) => a + Math.max(0, x.bal), 0), allLeft = L.reduce((a, x) => a + (x.inf ? 0 : Math.max(0, x.bal)), 0), liv = pre - reserve - extra;
+    if (expLeft <= 0.5 && !qEnd && Q.length) qEnd = p;
+    rows.push({p, sched, schedTotal, one, reserve, extra, targets, living: liv, short: living > 0 ? Math.max(0, living - liv) : 0, spare: living > 0 ? Math.max(0, liv - living) : 0, expLeft, allLeft, cushion, frozen: !!frozen});
+    if (allLeft <= 0.5 && k >= 13) break;
+  }
+  const res = {rows, interest, ends, qEnd, hasQ: Q.length > 0};
+  if (noExtra) SIMB = res; else SIMC = res;
+  return res;
+}
+const simReset = () => { SIMC = SIMB = null; };
+// План кредитной части периода: из расчёта, из «заморозки» (период уже начался) либо, для прошлого, просто платежи.
+function cycleRow(p) {
+  const r = debtSim().rows.find(x => x.p === p); if (r) return r;
+  const D = S.settings.debt, f = D.cyc[p], dn = D.done[p] || {}; if (f) return {p, sched: f.sched, reserve: dn.r ? +dn.r.a || 0 : 0, extra: dn.e ? +dn.e.a || 0 : 0, targets: dn.e ? dn.e.t || [] : [], frozen: true};
+  if (p >= curPeriod()) return null;
+  const sched = {}; for (const l of S.settings.loans.filter(isActive)) if (+l.pay > 0) sched[bankOf(l)] = (sched[bankOf(l)] || 0) + +l.pay;
+  return {p, sched, reserve: 0, extra: 0, targets: []};
+}
+// Когда период начался, его платежи по графику фиксируются: дальнейшие обновления остатков их уже не меняют.
+function freezeCycle(p) {
+  const D = S.settings.debt; if (D.cyc[p]) return;
+  const r = debtSim().rows.find(x => x.p === p); if (!r || !Object.keys(r.sched).length) return;
+  D.cyc[p] = {sched: clone(r.sched)};
+  simReset(); Store.save('meta/settings');
+}
+const planOn = () => S.settings.loans.length > 0 && (!S.settings.planFrom || curPeriod() >= S.settings.planFrom);
+const focusCycle = () => { const c = curPeriod(), nx = shiftMonth(c, 1), pf = S.settings.planFrom; return dayDiff(today(), pStart(nx)) <= 6 || (pf && c < pf) ? nx : c; };
+/* Обязательства периода: всё, что уходит с дохода до трат «на жизнь». У каждой строки: сумма по плану (a),
+   сколько уже найдено в операциях той же категории (cov), отмечена ли вручную (done), сколько ещё впереди (rest). */
+function commitments(p, st) {
+  const s = S.settings, D = s.debt, done = D.done[p] || {}, out = [];
+  const add = (id, n, a, c, kind, x) => { if (a > 0.5) out.push(Object.assign({id, n, a, c, kind}, x || {})); };
+  for (const f of s.fixed) add('f:' + f.id, f.n, +f.a || 0, f.c || 'other', 'fix');
+  if (!s.fixed.length) {
+    const prev = [1, 2, 3].map(k => stats(shiftMonth(p, -k))).filter(x => x.n > 0);
+    if (prev.length) for (const c of s.cats) if (c.f && c.k === 'exp' && c.id !== 'loans') add('c:' + c.id, c.n, prev.reduce((a, x) => a + (x.by[c.id] || 0), 0) / prev.length, c.id, 'avg');
+  }
+  const row = cycleRow(p);
+  if (row) {
+    for (const b of Object.keys(row.sched)) add('s:' + b, b + ': платежи по графику', row.sched[b], 'loans', 'sched', {bank: b});
+    add('r', 'Резерв на непредвиденное', row.reserve, 'cushion', 'reserve');
+    add('e', 'Досрочное погашение', row.extra, 'loans', 'extra', {targets: row.targets});
+  }
+  if (+s.investPlan > 0) add('inv', 'Накопления и инвестиции', +s.investPlan, 'invest', 'inv');
+  for (const o of D.oneoff) if (o.p === p) add('o:' + o.id, o.n, +o.a || 0, o.c || 'other', 'one');
+  const pool = {}; let total = 0, covered = 0, due = 0;
+  for (const x of out) {
+    if (!(x.c in pool)) pool[x.c] = (cat(x.c) || {}).k === 'sav' ? (st.savBy[x.c] || 0) : (st.by[x.c] || 0);
+    const cv = Math.max(0, Math.min(x.a, pool[x.c])); pool[x.c] -= cv;
+    x.cov = cv; x.done = !!done[x.id]; x.paid = x.done || cv >= x.a - 0.5;
+    x.rest = x.done ? (cv > 0.5 ? 0 : x.a) : x.a - cv;
+    total += x.a; covered += cv; due += x.rest;
+  }
+  return {list: out, total, covered, due};
+}
 function plan(m) {
-  const st = stats(m), s = S.settings, cur = ym(today()), avg = a => a.reduce((x, y) => x + y, 0) / a.length;
-  const planInc = s.income.reduce((a, i) => a + (+i.a || 0), 0), oblig = s.loans.reduce((a, l) => a + (+l.pay || 0), 0), inv = +s.investPlan || 0;
-  const isCur = m === cur, dim = daysIn(m), day = isCur ? new Date().getDate() : m < cur ? dim : 0;
-  const fixed = {}; for (const c of s.cats) if (c.f && c.id !== 'loans') fixed[c.id] = 1;
-  const fixOf = x => Object.keys(x.by).reduce((a, c) => a + (fixed[c] ? x.by[c] : 0), 0);
-  const prev = [1, 2, 3].map(k => stats(shiftMonth(m, -k))).filter(x => x.n > 0);
-  const avgFix = prev.length ? avg(prev.map(fixOf)) : null, avgVar = prev.length ? avg(prev.map(x => x.exp - x.loans - fixOf(x))) : null;
-  const incBase = Math.max(planInc, st.inc), budget = incBase - inv, fixSpent = fixOf(st), fixExp = Math.max(fixSpent, avgFix || 0);
-  const future = isCur || m > cur, upLoans = future ? Math.max(0, oblig - st.loans) : 0, upFix = future ? fixExp - fixSpent : 0;
-  const varBudget = Math.max(0, budget - oblig - fixExp), varSpent = st.exp - st.loans - fixSpent;
-  const free = budget - st.exp - upLoans - upFix, left = Math.max(1, dim - day + 1), tShare = day / dim;
+  const st = stats(m), s = S.settings, cur = curPeriod(), avg = a => a.reduce((x, y) => x + y, 0) / a.length;
+  const planInc = s.income.reduce((a, i) => a + (+i.a || 0), 0), incBase = Math.max(planInc, st.inc);
+  const isCur = m === cur, dim = pDays(m), day = isCur ? dayDiff(pStart(m), today()) + 1 : m < cur ? dim : 0;
+  const cm = commitments(m, st), future = isCur || m > cur, spentAll = st.exp + st.sav;
+  const varBudget = Math.max(0, incBase - cm.total), varSpent = Math.max(0, spentAll - cm.covered);
+  const free = incBase - spentAll - (future ? cm.due : 0), left = Math.max(1, dim - day + 1), tShare = day / dim;
   const burn = varBudget > 0 && day >= 4 && isCur ? (varSpent / varBudget) / tShare : null;
+  const prev = [1, 2, 3].map(k => shiftMonth(m, -k)).map(q => ({q, x: stats(q)})).filter(o => o.x.n > 0).map(o => Math.max(0, o.x.exp + o.x.sav - commitments(o.q, o.x).covered));
+  const avgVar = prev.length ? avg(prev) : null, sum = k => cm.list.reduce((a, x) => a + (k.includes(x.kind) ? x.a : 0), 0);
   let fc = null;
   if (isCur && st.n > 0) { const run = varSpent / tShare; fc = avgVar != null ? tShare * run + (1 - tShare) * avgVar : day >= 5 ? run : null; }
-  return {st, planInc, oblig, inv, isCur, dim, day, incBase, budget, upLoans, upFix, fixExp, fixSpent, varBudget, varSpent, free, left, tShare, burn, avgPrev: avgVar, fc, fcSave: fc == null ? null : varBudget - fc};
+  return {st, cm, planInc, isCur, dim, day, incBase, oblig: sum(['sched']), early: sum(['extra', 'reserve']), fixExp: sum(['fix', 'avg']), inv: sum(['inv']), one: sum(['one']), varBudget, varSpent, free, left, tShare, burn, avgPrev: avgVar, fc, fcSave: fc == null ? null : varBudget - fc, started: !s.planFrom || m >= s.planFrom};
 }
 function recurring() {
   const cur = ym(today()), seen = {};
-  for (let k = 0; k < 3; k++) for (const t of monthTx(shiftMonth(cur, -k))) {
+  for (let k = 0; k < 3; k++) for (const t of rawTx(shiftMonth(cur, -k))) {
     if (t.a >= 0 || kindOf(t) === 'tr' || t.c === 'loans') continue;
     const key = mkey(t.m); if (key.length < 3) continue;
     (seen[key] = seen[key] || {m: t.m, months: {}, amts: []}).months[k] = 1; seen[key].amts.push(-t.a);
@@ -297,58 +482,73 @@ function recurring() {
     .map(x => ({m: x.m, a: x.amts.reduce((a, b) => a + b, 0) / x.amts.length})).sort((a, b) => b.a - a.a);
 }
 function insights(m) {
-  const p = plan(m), st = p.st, out = [], add = (lvl, t) => out.push({lvl, t});
+  const p = plan(m), st = p.st, s = S.settings, out = [], add = (lvl, t) => out.push({lvl, t}), w = periodWord();
   if (st.un) add('warn', 'Не разобрано операций: ' + st.un + '. Пока они в «Без категории», цифры предварительные.');
   if (p.isCur && p.burn != null && st.n) {
-    if (p.burn > 1.3) add('crit', 'Темп трат ' + p.burn.toFixed(2).replace('.', ',') + '× от плана. Если не сбавить, месячный бюджет закончится примерно ' + Math.max(p.day, Math.min(p.dim, Math.round(p.dim / p.burn))) + '-го числа.');
+    if (p.burn > 1.3) add('crit', 'Темп трат ' + p.burn.toFixed(2).replace('.', ',') + '× от плана. Если не сбавить, деньги на жизнь закончатся примерно на ' + Math.max(p.day, Math.min(p.dim, Math.round(p.dim / p.burn))) + '-й день ' + w + ' из ' + p.dim + '.');
     else if (p.burn > 1.05) add('warn', 'Траты идут немного быстрее плана: ' + p.burn.toFixed(2).replace('.', ',') + '×.');
     else add('good', 'Темп трат в пределах плана: ' + p.burn.toFixed(2).replace('.', ',') + '×.');
   }
-  for (const c of S.settings.cats) if (c.b > 0 && (st.by[c.id] || 0) > c.b) add('crit', '«' + c.n + '»: ' + money(st.by[c.id]) + ' при бюджете ' + money(c.b) + '. Перерасход ' + money(st.by[c.id] - c.b) + '.');
-  if (p.avgPrev != null) for (const c of S.settings.cats) {
-    if (c.k !== 'exp' || c.id === 'loans') continue;
-    const prev = [1, 2, 3].map(k => stats(shiftMonth(m, -k))).filter(x => x.n > 0).map(x => x.by[c.id] || 0);
-    const avg = prev.reduce((a, b) => a + b, 0) / (prev.length || 1), now = st.by[c.id] || 0;
-    if (avg > 5000 && now > avg * 1.4 && now - avg > 15000) add('warn', '«' + c.n + '» выше обычного: ' + money(now) + ' против ' + money(avg) + ' в среднем за прошлые месяцы.');
+  for (const c of s.cats) if (c.b > 0 && (st.by[c.id] || 0) > c.b) add('crit', '«' + c.n + '»: ' + money(st.by[c.id]) + ' при бюджете ' + money(c.b) + '. Перерасход ' + money(st.by[c.id] - c.b) + '.');
+  const prev = [1, 2, 3].map(k => stats(shiftMonth(m, -k))).filter(x => x.n > 0), fixedCat = {}; for (const f of s.fixed) fixedCat[f.c] = 1;
+  if (prev.length) for (const c of s.cats) {
+    if (c.k !== 'exp' || c.id === 'loans' || fixedCat[c.id]) continue;
+    const avg = prev.reduce((a, x) => a + (x.by[c.id] || 0), 0) / prev.length, now = st.by[c.id] || 0;
+    if (avg > 5000 && now > avg * 1.4 && now - avg > 15000) add('warn', '«' + c.n + '» выше обычного: ' + money(now) + ' против ' + money(avg) + ' в среднем за прошлые периоды.');
   }
-  const top = Object.entries(st.by).filter(e => e[0] !== 'loans' && e[0] !== 'none').sort((a, b) => b[1] - a[1])[0];
-  if (top && st.exp > 0) add('info', 'Главная статья расходов: «' + catName(top[0]) + '», ' + money(top[1]) + ' (' + pct(top[1] / st.exp * 100) + ' всех трат).');
+  const skip = {loans: 1, none: 1}; for (const x of p.cm.list) if (x.kind !== 'avg') skip[x.c] = 1;
+  const top = Object.entries(st.by).filter(e => !skip[e[0]]).sort((a, b) => b[1] - a[1])[0];
+  if (top && p.varSpent > 0) add('info', 'Главная статья трат на жизнь: «' + catName(top[0]) + '», ' + money(top[1]) + '.');
   const rec = recurring();
   if (rec.length) add('info', 'Регулярные списания: ' + rec.slice(0, 4).map(r => r.m + ' ' + money(r.a)).join(', ') + '. Всего около ' + money(rec.reduce((a, r) => a + r.a, 0)) + ' в месяц.');
-  if (!p.inv) add('info', 'Не задано, сколько откладывать в месяц. Укажи сумму в разделе «Ещё», и она будет вычитаться из свободных денег.');
-  else if (p.isCur) { if (st.sav >= p.inv) add('good', 'План инвестиций на месяц выполнен: отложено ' + money(st.sav) + '.'); else add('info', 'До плана инвестиций осталось отложить ' + money(p.inv - st.sav) + '.'); }
-  if (p.incBase > 0 && p.oblig / p.incBase > 0.3) add('warn', 'Платежи по кредитам забирают ' + pct(p.oblig / p.incBase * 100) + ' дохода. Выше 30% считается высокой нагрузкой.');
-  for (const l of S.settings.loans) if (+l.rate > 0) {
-    const d = +S.settings.depositRate || 0;
-    if (+l.rate > d + 1) add('warn', '«' + l.n + '»: ставка ' + pct(+l.rate) + ' выше доходности депозита ' + pct(d) + '. Досрочное погашение выгоднее вложений.');
+  const act = s.loans.filter(isActive), q = queue(act);
+  if (!act.length) {
+    if (!p.inv && !s.fixed.some(f => (cat(f.c) || {}).k === 'sav')) add('info', 'Не задано, сколько откладывать в месяц. Укажи сумму в разделе «Ещё», и она будет вычитаться из свободных денег.');
+    else if (p.isCur && p.inv) { if (st.sav >= p.inv) add('good', 'План накоплений выполнен: отложено ' + money(st.sav) + '.'); else add('info', 'До плана накоплений осталось отложить ' + money(p.inv - st.sav) + '.'); }
   }
-  if (S.settings.loans.some(l => !(+l.rate > 0))) add('info', 'По кредитам не указана ставка (ГЭСВ). Добавь её в разделе «Ещё», чтобы сравнить досрочное погашение с депозитом.');
-  if (st.inc > 0 && !p.isCur) { const sr = (st.inc - st.exp) / st.inc * 100; add(sr >= 15 ? 'good' : sr >= 0 ? 'info' : 'crit', 'Норма сбережений за месяц: ' + pct(sr) + '.'); }
+  const pays = p.oblig + s.fixed.reduce((a, f) => a + (f.c === 'carloan' ? +f.a || 0 : 0), 0);
+  if (p.incBase > 0 && pays / p.incBase > 0.3) add('warn', 'Платежи по кредитам забирают ' + pct(pays / p.incBase * 100) + ' дохода. Выше 30% считается высокой нагрузкой.');
+  if (q.length) { const sim = debtSim(), base = debtSim(true), save = base.interest - sim.interest; add('info', 'В очереди досрочного погашения кредитов: ' + q.length + ' на ' + money(q.reduce((a, l) => a + +l.bal, 0)) + '.' + (sim.qEnd && save > 1000 ? ' По плану очередь закроется: ' + monthYear(sim.qEnd) + ', экономия на процентах около ' + money(Math.round(save / 1000) * 1000) + '.' : ' Порядок и суммы — на вкладке «Кредиты».')); }
+  if (act.some(l => l.bal != null && !(+l.rate >= 0 && l.rate !== null && l.rate !== ''))) add('info', 'По части кредитов не указана ставка (ГЭСВ). Добавь её на вкладке «Кредиты», чтобы приложение выстроило очередь погашения.');
+  if (st.inc > 0 && !p.isCur) { const sr = (st.inc - st.exp) / st.inc * 100; add(sr >= 15 ? 'good' : sr >= 0 ? 'info' : 'crit', 'Норма сбережений за период: ' + pct(sr) + '.'); }
   return out;
 }
 
-
 /* ---------- автокатегории ---------- */
 const KW = [
- [/на kaspi депозит|с kaspi депозита|пополнение депозита|на депозит|с депозита/i, 'invest'],
+ [/на kaspi депозит|с kaspi депозита|пополнение депозита|на депозит|с депозита/i, 'deposit'],
+ [/отбасы|otbasy|жилстройсбер|жссб/i, 'otbasy'],
  [/со своего сч[её]та|между своими|с карты другого банка|на карту другого банка|own account/i, 'transfer'],
+ [/glovo|wolt|yandex ?eda|яндекс ?еда|chocofood|доставка еды/i, 'delivery'],
+ [/coffee|кофе|starbucks|пекарн|bakery|вендинг/i, 'coffee'],
  [/magnum|small\b|galmart|ramstore|арзан|анвар|toimart|carefood|продукт|супермаркет|гастроном|fix ?price|airba|arbuz|рынок|базар|минимаркет/i, 'food'],
- [/glovo|wolt|yandex ?eda|яндекс ?еда|chocofood|кафе|cafe|coffee|кофе|restaurant|ресторан|burger|kfc|mcdonald|pizza|пицц|суши|sushi|doner|донер|столовая|bahandi|hardee|starbucks|чайхана|бар\b|pub\b/i, 'cafe'],
- [/yandex ?go|яндекс ?(go|такси)|indrive|uber|такси|taxi|onay|онай|автобус|метро|aviata|air ?astana|flyarystan|scat\b|ktz|railways|anytime/i, 'transport'],
- [/азс|sinooil|helios|qazaq ?oil|royal petrol|petrol|бензин|автомойк|шиномонтаж|парковк|parking|автозапчаст|kolesa/i, 'auto'],
+ [/кафе|cafe|restaurant|ресторан|burger|kfc|mcdonald|pizza|пицц|суши|sushi|doner|донер|столовая|bahandi|hardee|чайхана|бар\b|pub\b/i, 'cafe'],
+ [/yandex ?go|яндекс ?(go|такси)|indrive|uber|такси|taxi/i, 'taxi'],
+ [/onay|онай|автобус|метро|ktz|railways|anytime|самокат/i, 'transport'],
+ [/aviata|air ?astana|flyarystan|scat\b|booking|airbnb|отель|hotel|hostel|авиабилет/i, 'travel'],
+ [/азс|sinooil|helios|qazaq ?oil|royal petrol|petrol|бензин|газпромнефть/i, 'fuel'],
+ [/автомойк|шиномонтаж|парковк|parking|автозапчаст|kolesa|автосервис/i, 'auto'],
  [/beeline|kcell|activ\b|tele2|altel|izi\b|казахтелеком|kazakhtelecom|telecom|id ?net|интернет|alma ?tv/i, 'telecom'],
  [/аптек|pharm|europharma|biosfera|sadyhan|клиник|clinic|стоматолог|dent|medical|медицин|invivo|olymp|doctor/i, 'health'],
+ [/фитнес|fitness|gym\b|бассейн|спортзал|тренаж/i, 'sport'],
+ [/барбер|barber|салон красоты|парикмах|стрижк|маникюр|косметолог/i, 'beauty'],
  [/netflix|spotify|youtube|apple\.com|itunes|google ?(play|one|storage)|yandex ?plus|яндекс ?плюс|ivi\b|kinopoisk|кинопоиск|chatgpt|openai|anthropic|claude|github|jetbrains|notion|icloud|подписк/i, 'subs'],
  [/коммунал|аренд|квартплат|алсеко|alseco|ерц|кск|осмд|энергосбыт|водоканал|домофон|rent\b/i, 'home'],
- [/wildberries|ozon|kaspi ?магазин|kaspi ?shop|technodom|sulpak|mechta|alser|dns\b|waikiki|zara|h&m|adidas|nike|sportmaster|leroy|ikea|marwin|meloman|flip\.kz|aliexpress|temu|одежд|обувь/i, 'shop'],
- [/кино|kinopark|chaplin|cinemax|steam|playstation|xbox|театр|концерт|ticketon|боулинг|фитнес|fitness|gym\b|бассейн|spa\b|баня/i, 'fun'],
- [/курс|udemy|coursera|stepik|skillbox|обучен|книг|book|университет/i, 'edu'],
+ [/technodom|sulpak|mechta|alser|dns\b|белый ветер|istore|ispace/i, 'tech'],
+ [/waikiki|zara|h&m|adidas|nike|sportmaster|одежд|обувь|koton|defacto|intertop/i, 'clothes'],
+ [/leroy|ikea|хозтовар|мебел|jysk|стройматериал/i, 'house'],
+ [/wildberries|ozon|kaspi ?магазин|kaspi ?shop|marwin|meloman|flip\.kz|aliexpress|temu/i, 'shop'],
+ [/кино|kinopark|chaplin|cinemax|steam|playstation|xbox|театр|концерт|ticketon|боулинг|баня|караоке/i, 'fun'],
+ [/курс|udemy|coursera|stepik|skillbox|обучен|книг|book|университет|english|английск/i, 'edu'],
  [/погашени|кредит|рассрочк|kaspi red|займ|loan|ипотек/i, 'loans'],
+ [/снятие|банкомат|atm\b/i, 'cashout'],
  [/комисси|штраф|пеня/i, 'fees'],
- [/зарплат|salary|заработн|аванс/i, 'salary'],
+ [/зарплат|salary|заработн/i, 'salary'],
+ [/аванс|преми/i, 'bonus'],
  [/возврат|refund/i, 'refund'],
  [/кэшбэк|cashback|бонус|вознагражден/i, 'cashback'],
- [/депозит|вклад|freedom broker|tabys|halyk invest|брокер/i, 'invest']
+ [/депозит|вклад/i, 'deposit'],
+ [/freedom broker|tabys|halyk invest|брокер|tradernet/i, 'invest']
 ];
 const mkey = m => String(m || '').toLowerCase().replace(/[0-9]+/g, ' ').replace(/[^a-zа-яёәіңғүұқөһ&]+/gi, ' ').trim().split(' ').slice(0, 3).join(' ');
 const rkey = t => (t.a < 0 ? '-' : '+') + mkey(t.m);
@@ -452,6 +652,63 @@ function dedupe(rows, acc) {
 }
 
 let IMP = null;
+/* ---------- личный план и справка о задолженности ---------- */
+function applyPlan(raw) {
+  const s = S.settings;
+  if (Array.isArray(raw.income)) s.income = clone(raw.income);
+  if (raw.payday != null) s.payday = +raw.payday || 1;
+  if (raw.living != null) s.living = +raw.living || 0;
+  if (raw.investPlan != null) s.investPlan = +raw.investPlan || 0;
+  if (Array.isArray(raw.accounts)) for (const a of raw.accounts) if (a && a.id && !s.accounts.some(x => x.id === a.id)) { const i = s.accounts.findIndex(x => x.id === 'cash'); s.accounts.splice(i < 0 ? s.accounts.length : i, 0, {id: String(a.id), n: String(a.n || a.id)}); }
+  if (Array.isArray(raw.fixed)) s.fixed = raw.fixed.map(f => ({id: String(f.id || uid()), n: String(f.n || 'Расход'), a: +f.a || 0, c: cat(f.c) ? f.c : 'other'}));
+  if (Array.isArray(raw.loans)) s.loans = raw.loans.map(normLoan);
+  const d = raw.debt || {}; s.debt = normDebt({reserve: d.reserve || null, cushion: +d.cushion || 0, oneoff: Array.isArray(d.oneoff) ? clone(d.oneoff) : [], rules: Array.isArray(d.rules) ? d.rules.map(String) : []});
+  const tot = s.loans.filter(isActive).reduce((a, l) => a + (+l.bal || 0), 0); s.debt.base = {total: tot, at: today()};
+  s.planFrom = raw.planFrom || null; s.onboarded = true;
+  S.month = curPeriod(); S.cyc = null; S.tab = 'loans'; setHash(); simReset(); Store.save('meta/settings');
+  if (planOn()) freezeCycle(curPeriod());
+  toast('План загружен: кредитов ' + s.loans.length + ', обязательных расходов ' + s.fixed.length + '.'); render(); window.scrollTo(0, 0);
+}
+const isDebtCert = lines => { const h = lines.slice(0, 60).join(' '); return /справка/i.test(h) && /задолженност/i.test(h) && lines.some(l => /остаток долга/i.test(l)); };
+function parseDebtCert(lines) {
+  const out = []; let cur = null, at = null;
+  for (const raw of lines) {
+    const l = String(raw || '').replace(/\s+/g, ' ').trim();
+    if (!at && !cur && !out.length) { const m = l.match(/(?:^|\s)(\d{1,2}) (января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря) (\d{4})(?=\s|$)/i), mi = m ? MG.indexOf(m[2].toLowerCase()) : -1; if (mi >= 0) at = m[3] + '-' + pad(mi + 1) + '-' + pad(+m[1]); }
+    const k = l.match(/(Кредит Наличными|Кредит на Покупки|Карта для платежей|Kaspi Red|Рассрочка)[^0-9]{0,40}?от (\d{2})\.(\d{2})\.(\d{4})/i);
+    if (k) { cur = {kk: /наличн/i.test(k[1]) ? 'cash' : /карта/i.test(k[1]) ? 'card' : 'buy', date: k[4] + '-' + k[3] + '-' + k[2]}; continue; }
+    const b = l.match(/Остаток долга\s+(\d[\d   ]*(?:[.,]\d{1,2})?)/i);
+    if (b && cur) { cur.bal = parseNum(b[1]); if (isFinite(cur.bal)) out.push(cur); cur = null; }
+  }
+  return {at: at || today(), list: out.filter(x => x.bal > 0.5)};
+}
+let CERT = null;
+function debtCert(lines) {
+  const c = parseDebtCert(lines), loans = S.settings.loans.filter(l => isActive(l) && /kaspi/i.test((l.bank || '') + ' ' + l.n)), pairs = [], usedL = {}, usedC = {};
+  c.list.forEach((x, i) => { for (const l of loans) if (l.date === x.date && (!l.kk || l.kk === x.kk)) pairs.push({i, l, d: Math.abs((+l.bal || 0) - x.bal)}); });
+  pairs.sort((a, b) => a.d - b.d); const upd = [];
+  for (const pr of pairs) { if (usedL[pr.l.id] || usedC[pr.i]) continue; usedL[pr.l.id] = usedC[pr.i] = 1; upd.push({l: pr.l, bal: c.list[pr.i].bal}); }
+  const fresh = c.list.filter((x, i) => !usedC[i]), gone = loans.filter(l => !usedL[l.id] && l.date), dd = d => d.slice(8) + '.' + d.slice(5, 7) + '.' + d.slice(0, 4);
+  CERT = {at: c.at, upd, fresh, gone};
+  if (!c.list.length) return toast('В справке не нашлось кредитов с остатком.');
+  const older = upd.some(u => u.l.asof && u.l.asof > c.at), sumNew = c.list.reduce((a, x) => a + x.bal, 0);
+  sheet('<h3>Справка Kaspi от ' + esc(dayLabel(c.at)) + '</h3><p>Кредитов с остатком: <b>' + c.list.length + '</b> на <b>' + esc(money(sumNew)) + '</b>. Совпало с твоим списком: ' + upd.length + '.</p>' +
+    (older ? '<p class="neg">Справка старее, чем остатки в приложении. Обновление вернёт более ранние суммы.</p>' : '') +
+    (upd.length ? '<div class="list">' + upd.map(u => '<div class="set"><span>' + esc(u.l.n) + '</span><span class="num">' + esc(fmt(u.l.bal || 0)) + ' → ' + esc(money(u.bal)) + '</span></div>').join('') + '</div>' : '') +
+    (fresh.length ? '<p class="small muted">Новых в справке: ' + fresh.length + ' (' + esc(fresh.map(x => (x.kk === 'cash' ? 'наличными' : 'покупки') + ' от ' + dd(x.date)).join(', ')) + '). Они будут добавлены без платежа и ставки: допиши их в карточке кредита.</p>' : '') +
+    (gone.length ? '<p class="small muted">Нет в справке: ' + esc(gone.map(l => l.n).join(', ')) + '. Если кредит закрыт, отметь это в его карточке.</p>' : '') +
+    '<p class="small muted">В справке указан основной долг. Сумма «погасить досрочно сегодня» в приложении банка чуть выше: в неё входят проценты за прошедшие дни.</p>' +
+    '<div class="row"><button type="button" class="btn fit" data-act="certGo">Обновить остатки</button><button type="button" class="btn ghost" data-act="close">Отмена</button></div>');
+  $('#toast').hidden = true;
+}
+function certGo() {
+  if (!CERT) return; const dd = d => d.slice(8) + '.' + d.slice(5, 7) + '.' + d.slice(0, 4);
+  if (planOn()) freezeCycle(curPeriod());
+  for (const u of CERT.upd) { const l = loanById(u.l.id); if (l) { l.bal = u.bal; l.asof = CERT.at; } }
+  for (const x of CERT.fresh) S.settings.loans.push(normLoan({n: 'Kaspi ' + (x.kk === 'cash' ? 'наличными ' : 'покупки ') + dd(x.date).slice(0, 5), bank: 'Kaspi', kk: x.kk, date: x.date, bal: x.bal, asof: CERT.at, due: 31}));
+  const n = CERT.upd.length, f = CERT.fresh.length; CERT = null; simReset(); Store.save('meta/settings'); closeSheet(); S.tab = 'loans'; setHash();
+  toast('Остатки обновлены: ' + n + (f ? ', добавлено новых: ' + f : '') + '.'); render();
+}
 async function handleFiles(files) {
   const file = files[0]; if (!file) return;
   try {
@@ -459,6 +716,7 @@ async function handleFiles(files) {
     if (file.type.startsWith('image/')) return toast('Изображения не распознаются. Загрузи выписку в PDF или вставь её текст.');
     toast('Читаю ' + file.name);
     const lines = await fileLines(file);
+    if (isDebtCert(lines)) return debtCert(lines);
     let rows = parseLines(lines); if (rows.length < 2) { const alt = parseLines(lines, true); if (alt.length > rows.length) rows = alt; }
     const head = lines.slice(0, 15).join('\n'), text = lines.join('\n'), has = id => S.settings.accounts.some(a => a.id === id);
     const bank = /forte/i.test(head) && has('forte') ? 'forte' : /kaspi/i.test(head) && has('kaspi') ? 'kaspi' : /forte/i.test(text) && has('forte') ? 'forte' : /kaspi/i.test(text) && has('kaspi') ? 'kaspi' : (S.settings.accounts[0] || {}).id;
@@ -583,71 +841,116 @@ const IC = {
   box: '<path d="M4 8l8-4 8 4v8l-8 4-8-4V8zM4 8l8 4 8-4M12 12v8"/>',
   trash: '<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10 11v6M14 11v6"/>'
 };
+Object.assign(IC, {
+  fork: '<path d="M7 3v6a2.5 2.5 0 0 0 5 0V3M9.5 11.5V21M17 21V3c-2 1.5-3 4-3 7 0 1.5 1 2.5 3 2.5"/>',
+  bus: '<path d="M6 17V6.5A2.5 2.5 0 0 1 8.5 4h7A2.5 2.5 0 0 1 18 6.5V17M5 17h14M6 11h12M8.5 17v3M15.5 17v3"/>',
+  wrench: '<path d="M14.6 6.2a4 4 0 0 0-5.3 5.3L4 16.8 7.2 20l5.3-5.3a4 4 0 0 0 5.3-5.3l-2.6 2.6-2.4-.6-.6-2.4z"/>',
+  dumb: '<path d="M4 9.5v5M7 7v10M17 7v10M20 9.5v5M7 12h10"/>',
+  scissors: '<circle cx="6.5" cy="7" r="2.5"/><circle cx="6.5" cy="17" r="2.5"/><path d="M8.6 8.5L20 18M8.6 15.5L20 6"/>',
+  shirt: '<path d="M8.5 4l3.5 2 3.5-2L20 7.5l-3 3V20H7v-9.5l-3-3z"/>',
+  laptop: '<path d="M6 6h12v9H6zM3 19h18"/>',
+  sofa: '<path d="M6 11V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3M4 12.5a1.5 1.5 0 0 1 3 0V15h10v-2.5a1.5 1.5 0 0 1 3 0V18H4zM7 18v2M17 18v2"/>',
+  plane: '<path d="M3.5 12.5L20.5 4l-5 16.5-3.6-6.4z"/><path d="M11.9 14.1L20.5 4"/>',
+  users: '<circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.4a3 3 0 0 1 0 5.6M17.5 14a5 5 0 0 1 3 5"/>',
+  cash: '<rect x="3" y="7" width="18" height="10" rx="2"/><circle cx="12" cy="12" r="2.2"/>',
+  star: '<path d="M12 4l2.4 5 5.6.7-4.1 3.8 1.1 5.5-5-2.7-5 2.7 1.1-5.5L4 9.7 9.6 9z"/>',
+  shield: '<path d="M12 3.5l7 2.8v5c0 4.3-2.9 7.6-7 9.2-4.1-1.6-7-4.9-7-9.2v-5z"/>',
+  card: '<rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M3 10.5h18M7 15h3"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  flag: '<path d="M6 21V4M6 5h11l-2 3.5 2 3.5H6"/>',
+  hand: '<path d="M4 15l4-1 4 2h4a1.5 1.5 0 0 0 0-3h-3M4 12v7M16 13l3.5-2a1.4 1.4 0 0 1 1.5 2.3L16 17H9"/><circle cx="14" cy="6.5" r="2.5"/>'
+});
 const ico = k => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (IC[k] || IC.dots) + '</svg>';
-const CAT_UI = {food: ['cart', '#34c759'], cafe: ['cup', '#ff9500'], transport: ['car', '#007aff'], auto: ['fuel', '#5856d6'], home: ['house', '#af52de'], telecom: ['phone', '#32ade6'], health: ['heart', '#ff2d55'], shop: ['bag', '#ff9f0a'], fun: ['play', '#ff375f'], subs: ['repeat', '#5e5ce6'], edu: ['book', '#30b0c7'], gifts: ['gift', '#ff6482'], loans: ['bank', '#8e8e93'], fees: ['percent', '#8e8e93'], other: ['dots', '#8e8e93'], salary: ['down', '#34c759'], cashback: ['percent', '#30b0c7'], income: ['down', '#30b0c7'], refund: ['undo', '#32ade6'], invest: ['chart', '#007aff'], transfer: ['swap', '#8e8e93'], none: ['question', '#c7c7cc']};
+const CAT_UI = {food: ['cart', '#34c759'], cafe: ['fork', '#ff9500'], delivery: ['box', '#ff7a45'], coffee: ['cup', '#a2845e'], taxi: ['car', '#ffcc00'], transport: ['bus', '#007aff'], fuel: ['fuel', '#5856d6'], auto: ['wrench', '#636366'], carloan: ['key', '#3a3a8c'],
+  home: ['house', '#af52de'], telecom: ['phone', '#32ade6'], subs: ['repeat', '#5e5ce6'], health: ['heart', '#ff2d55'], sport: ['dumb', '#30b0c7'], beauty: ['scissors', '#ff6482'], clothes: ['shirt', '#bf5af2'], shop: ['bag', '#ff9f0a'], tech: ['laptop', '#0a84ff'], house: ['sofa', '#ac8e68'],
+  fun: ['play', '#ff375f'], travel: ['plane', '#64d2ff'], edu: ['book', '#30b0c7'], gifts: ['gift', '#ff6482'], family: ['users', '#ff9f0a'], debts: ['hand', '#8e8e93'], charity: ['heart', '#34c759'], loans: ['bank', '#8e8e93'], fees: ['percent', '#8e8e93'], cashout: ['cash', '#48a868'], other: ['dots', '#8e8e93'],
+  salary: ['down', '#34c759'], bonus: ['star', '#ffb800'], side: ['laptop', '#34c759'], cashback: ['percent', '#30b0c7'], giftin: ['users', '#30b0c7'], debtin: ['hand', '#32ade6'], refund: ['undo', '#32ade6'], income: ['down', '#30b0c7'],
+  otbasy: ['house', '#00a3a3'], cushion: ['shield', '#34c759'], deposit: ['bank', '#007aff'], invest: ['chart', '#007aff'], transfer: ['swap', '#8e8e93'], none: ['question', '#c7c7cc']};
 const catTile = id => { const u = CAT_UI[id] || ['dots', '#8e8e93']; return '<span class="tile" style="background:' + u[1] + '">' + ico(u[0]) + '</span>'; };
 const BADGE = {dep: ['#e3effc', '#1a5fb0'], bond: ['#dff6f0', '#00785f'], etf: ['#fdebe1', '#b8500f'], stock: ['#fdf3d9', '#8a5f00'], other: ['#fcecf3', '#b04a78']};
 const badge = (t, cls) => { const c = BADGE[cls] || BADGE.other; return '<span class="tile round" style="background:' + c[0] + ';color:' + c[1] + '">' + esc(String(t).replace(/[^A-Za-zА-Яа-яЁё0-9]/g, '').slice(0, 3).toUpperCase() || '•') + '</span>'; };
 
 /* ---------- отрисовка ---------- */
-const TABS = [['overview', 'Обзор', 'gauge'], ['ops', 'Операции', 'list'], ['portfolio', 'Портфель', 'chart'], ['more', 'Ещё', 'dots']];
+const TABS = [['overview', 'Обзор', 'gauge'], ['ops', 'Операции', 'list'], ['loans', 'Кредиты', 'card'], ['portfolio', 'Портфель', 'chart'], ['more', 'Ещё', 'dots']];
 function setHash() { try { if (location.hash !== '#' + S.tab) history.replaceState(null, '', '#' + S.tab); } catch (e) {} }
-const head = (title, mon) => '<header class="nav"><h1>' + title + '</h1>' + (mon ? '<div class="mon"><button type="button" data-act="mon" data-k="-1" aria-label="Предыдущий месяц">‹</button><b><span class="mf">' + esc(monthLabel(S.month)) + '</span><span class="ms" aria-hidden="true">' + MS[+S.month.slice(5) - 1] + ' ' + S.month.slice(0, 4) + '</span></b><button type="button" data-act="mon" data-k="1" aria-label="Следующий месяц">›</button></div>' : '') + '</header>';
+const head = (title, mon) => '<header class="nav"><h1>' + title + '</h1>' + (mon ? '<div class="mon"><button type="button" data-act="mon" data-k="-1" aria-label="Предыдущий период">‹</button><b><span class="mf">' + esc(periodLabel(S.month)) + '</span><span class="ms" aria-hidden="true">' + esc(periodShort(S.month)) + '</span></b><button type="button" data-act="mon" data-k="1" aria-label="Следующий период">›</button></div>' : '') + '</header>';
 function render() {
+  simReset();
   $('#tabs').innerHTML = TABS.map(t => '<button type="button" data-act="tab" data-k="' + t[0] + '"' + (S.tab === t[0] ? ' aria-current="page"' : '') + '>' + ico(t[2]) + t[1] + '</button>').join('');
   if (!S.ready) return;
   if (!TABS.some(t => t[0] === S.tab)) S.tab = 'overview';
-  $('#view').innerHTML = ({overview: vOverview, ops: vOps, portfolio: vPortfolio, more: vMore})[S.tab]();
+  $('#view').innerHTML = ({overview: vOverview, ops: vOps, loans: vLoans, portfolio: vPortfolio, more: vMore})[S.tab]();
   if (S.triage) drawTriage();
 }
 const short = v => v >= 1e6 ? (v / 1e6).toLocaleString('ru-RU', {maximumFractionDigits: 1}) + ' млн' : v >= 1e3 ? Math.round(v / 1e3) + ' тыс' : String(Math.round(v));
 function ring(spent, time) {
   const C = 2 * Math.PI * 34, a = Math.min(1, Math.max(0, spent)) * C, ang = (time * 360 - 90) * Math.PI / 180, tx = 42 + 34 * Math.cos(ang), ty = 42 + 34 * Math.sin(ang);
-  return '<div class="ringw"><svg viewBox="0 0 84 84" role="img" aria-label="Потрачено ' + Math.round(spent * 100) + ' процентов бюджета, прошло ' + Math.round(time * 100) + ' процентов месяца"><circle cx="42" cy="42" r="34" fill="none" stroke="var(--fill)" stroke-width="9"/>' + (a > 0.5 ? '<circle cx="42" cy="42" r="34" fill="none" stroke="var(--s1)" stroke-width="9" stroke-linecap="round" stroke-dasharray="' + a.toFixed(1) + ' ' + C.toFixed(1) + '" transform="rotate(-90 42 42)"/>' : '') + '<circle cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="3.4" fill="#fff" stroke="var(--ink)" stroke-width="1.8"/></svg><span>' + Math.round(spent * 100) + '%</span></div>';
+  return '<div class="ringw"><svg viewBox="0 0 84 84" role="img" aria-label="Потрачено ' + Math.round(spent * 100) + ' процентов суммы на жизнь, прошло ' + Math.round(time * 100) + ' процентов периода"><circle cx="42" cy="42" r="34" fill="none" stroke="var(--fill)" stroke-width="9"/>' + (a > 0.5 ? '<circle cx="42" cy="42" r="34" fill="none" stroke="var(--s1)" stroke-width="9" stroke-linecap="round" stroke-dasharray="' + a.toFixed(1) + ' ' + C.toFixed(1) + '" transform="rotate(-90 42 42)"/>' : '') + '<circle cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="3.4" fill="#fff" stroke="var(--ink)" stroke-width="1.8"/></svg><span>' + Math.round(spent * 100) + '%</span></div>';
 }
 function trendSvg() {
-  const cur = ym(today()), ms = [5, 4, 3, 2, 1, 0].map(k => shiftMonth(cur, -k)), data = ms.map(m => stats(m)), max = Math.max(1, ...data.map(d => Math.max(d.inc, d.exp)));
+  const cur = curPeriod(), ms = [5, 4, 3, 2, 1, 0].map(k => shiftMonth(cur, -k)), data = ms.map(m => stats(m)), max = Math.max(1, ...data.map(d => Math.max(d.inc, d.exp)));
   if (max <= 1) return '<p class="sub" style="margin:0">График появится после первых операций.</p>';
   const step = Math.pow(10, Math.floor(Math.log10(max))), top = Math.ceil(max / step) * step, W = 320, H = 150, L = 48, B = 20, T = 6, ph = H - B - T, bw = 13, slot = (W - L) / 6;
   const y = v => T + ph - v / top * ph, bar = (x, v, col) => { if (v <= 0) return ''; const yy = y(v), hh = T + ph - yy, r = Math.min(4, hh); return '<path d="M' + x + ' ' + (T + ph) + 'V' + (yy + r) + 'q0-' + r + ' ' + r + '-' + r + 'h' + (bw - 2 * r) + 'q' + r + ' 0 ' + r + ' ' + r + 'V' + (T + ph) + 'z" fill="var(' + col + ')"/>'; };
-  let s = '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Доходы и расходы за шесть месяцев">';
+  let s = '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Доходы и расходы за шесть периодов">';
   for (const g of [0, 0.5, 1]) s += '<line x1="' + L + '" x2="' + W + '" y1="' + y(top * g) + '" y2="' + y(top * g) + '" stroke="var(--sep)" stroke-width="1"/><text x="' + (L - 4) + '" y="' + (y(top * g) + 3.5) + '" text-anchor="end">' + esc(short(top * g)) + '</text>';
-  ms.forEach((m, i) => { const x = L + i * slot + (slot - bw * 2 - 2) / 2; s += bar(x, data[i].inc, '--s1') + bar(x + bw + 2, data[i].exp, '--s2') + '<text x="' + (L + i * slot + slot / 2) + '" y="' + (H - 5) + '" text-anchor="middle"' + (m === S.month ? ' style="fill:var(--ink);font-weight:700"' : '') + '>' + MS[+m.slice(5) - 1] + '</text><rect x="' + (L + i * slot) + '" y="0" width="' + slot + '" height="' + H + '" fill="transparent" data-act="pickMonth" data-k="' + m + '" style="cursor:pointer"><title>' + esc(monthLabel(m) + ': доход ' + money(data[i].inc) + ', расход ' + money(data[i].exp)) + '</title></rect>'; });
+  ms.forEach((m, i) => { const x = L + i * slot + (slot - bw * 2 - 2) / 2; s += bar(x, data[i].inc, '--s1') + bar(x + bw + 2, data[i].exp, '--s2') + '<text x="' + (L + i * slot + slot / 2) + '" y="' + (H - 5) + '" text-anchor="middle"' + (m === S.month ? ' style="fill:var(--ink);font-weight:700"' : '') + '>' + MS[+m.slice(5) - 1] + '</text><rect x="' + (L + i * slot) + '" y="0" width="' + slot + '" height="' + H + '" fill="transparent" data-act="pickMonth" data-k="' + m + '" style="cursor:pointer"><title>' + esc(periodLabel(m) + ': доход ' + money(data[i].inc) + ', расход ' + money(data[i].exp)) + '</title></rect>'; });
   const sel = stats(S.month);
-  return '<div class="legend"><span><i style="background:var(--s1)"></i>Доход</span><span><i style="background:var(--s2)"></i>Расход</span></div>' + s + '</svg><div class="readout"><span style="text-transform:capitalize">' + esc(monthLabel(S.month)) + '</span>: доход <b class="num">' + esc(money(sel.inc)) + '</b>, расход <b class="num">' + esc(money(sel.exp)) + '</b></div>';
+  return '<div class="legend"><span><i style="background:var(--s1)"></i>Доход</span><span><i style="background:var(--s2)"></i>Расход</span></div>' + s + '</svg><div class="readout">' + esc(periodLabel(S.month)) + ': доход <b class="num">' + esc(money(sel.inc)) + '</b>, расход <b class="num">' + esc(money(sel.exp)) + '</b></div>' + (payday() > 1 ? '<p class="sub" style="margin:6px 0 0">Столбец — период от зарплаты до зарплаты, подписан месяцем, в котором начался.</p>' : '');
 }
+const monthYear = p => MN[+p.slice(5) - 1] + ' ' + p.slice(0, 4);
+const cycTitle = p => payday() > 1 ? 'Зарплата ' + dayLabel(pStart(p)) : cap(monthLabel(p));
+const statTiles = arr => { const t = arr.map(x => [x[0], money(x[1])]), tl = Math.max(...t.map(x => x[1].length)), fs = tl <= 9 ? 17 : tl <= 10 ? 15 : tl <= 11 ? 13.5 : 12; return '<section class="stats">' + t.map(x => '<div class="stat"><span>' + x[0] + '</span><b style="font-size:' + fs + 'px">' + esc(x[1]) + '</b></div>').join('') + '</section>'; };
 function vOverview() {
-  const p = plan(S.month), st = p.st, has = st.n > 0, n = inboxCount();
+  const p = plan(S.month), st = p.st, has = st.n > 0, n = inboxCount(), s = S.settings, pd = payday() > 1, act = s.loans.filter(isActive), kv = (t, v, b) => '<dt>' + (b ? '<b>' + t + '</b>' : t) + '</dt><dd>' + (b ? '<b>' + esc(money(v)) + '</b>' : esc(money(v))) + '</dd>';
   let h = head('Обзор', true);
   if (allTx().some(t => t.demo)) h += '<section class="card" style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><span class="sub">Показаны демо-операции, это не твои данные.</span><button type="button" class="btn sm sec" data-act="demoOff">Удалить демо</button></section>';
   if (n) h += '<button type="button" class="cta" data-act="triage"><span class="tile">' + ico('tray') + '</span><span><b>Разобрать операции</b><small>Ждут категории: ' + n + '</small></span><span class="chev">›</span></button>';
-  if (p.isCur && !p.incBase) h += '<section class="card"><div class="lab">Доход не задан</div><p style="margin:6px 0 14px">Укажи зарплату и платежи, и здесь появится сумма, свободная до конца месяца.</p><div class="row"><button type="button" class="btn" data-act="onboard">Указать доход</button></div></section>';
+  if (act.length || s.fixed.length) {
+    const fc = focusCycle(), cl = commitments(fc, stats(fc)).list, open = cl.filter(x => !x.paid).length;
+    if (cl.length && open && (fc !== curPeriod() || p.day <= 12)) h += '<button type="button" class="cta alt" data-act="tab" data-k="loans"><span class="tile">' + ico('flag') + '</span><span><b>' + esc(cycTitle(fc)) + ': распределить</b><small>Отмечено ' + (cl.length - open) + ' из ' + cl.length + ' обязательных платежей</small></span><span class="chev">›</span></button>';
+  }
+  if (p.isCur && !p.started) h += '<section class="card"><div class="lab">План начинается с зарплаты</div><div class="big" style="font-size:30px">' + esc(dayLabel(pStart(s.planFrom))) + '</div><p class="sub" style="margin:6px 0 0">До этого дня приложение просто записывает операции. Что и куда уйдёт с первой зарплаты, уже расписано на вкладке «Кредиты».</p></section>';
+  else if (p.isCur && !p.incBase) h += '<section class="card"><div class="lab">Доход не задан</div><p style="margin:6px 0 14px">Укажи зарплату и платежи, и здесь появится сумма, свободная до конца месяца.</p><div class="row"><button type="button" class="btn" data-act="onboard">Указать доход</button></div></section>';
   else if (p.isCur) {
-    const spent = p.varBudget > 0 ? Math.min(1, Math.max(0, p.varSpent / p.varBudget)) : 0, lvl = p.burn == null || !has ? '' : p.burn > 1.3 ? 'crit' : p.burn > 1.05 ? 'warn' : 'ok', up = [];
-    if (p.upLoans) up.push('кредиты ' + money(p.upLoans)); if (p.upFix > 0) up.push('постоянные расходы ' + money(p.upFix));
-    h += '<section class="card"><div class="hero"><div><div class="lab">Свободно до конца месяца</div><div class="big' + (p.free < 0 ? ' neg' : '') + '">' + esc(money(p.free)) + '</div><div class="sub">' + (p.free > 0 ? esc(money(p.free / p.left)) + ' в день · ещё ' + p.left + ' дн.' : 'Бюджет месяца исчерпан') + '</div></div>' + ring(spent, p.tShare) + '</div>' +
+    const spent = p.varBudget > 0 ? Math.min(1, Math.max(0, p.varSpent / p.varBudget)) : 0, lvl = p.burn == null || !has ? '' : p.burn > 1.3 ? 'crit' : p.burn > 1.05 ? 'warn' : 'ok';
+    h += '<section class="card"><div class="hero"><div><div class="lab">' + (pd ? 'Свободно до зарплаты' : 'Свободно до конца месяца') + '</div><div class="big' + (p.free < 0 ? ' neg' : '') + '">' + esc(money(p.free)) + '</div><div class="sub">' + (p.free > 0 ? esc(money(p.free / p.left)) + ' в день · ещё ' + p.left + ' дн.' : 'Деньги на жизнь в этом периоде закончились') + '</div></div>' + ring(spent, p.tShare) + '</div>' +
       (lvl ? '<div style="margin-top:12px"><span class="pill ' + lvl + '">Темп трат ' + p.burn.toFixed(2).replace('.', ',') + '× · ' + (lvl === 'ok' ? 'в норме' : lvl === 'warn' ? 'быстрее плана' : 'перерасход') + '</span></div>' : '') +
-      '<p class="sub" style="margin:10px 0 0">Кольцо показывает долю потраченного бюджета на переменные траты, точка на нём — сколько прошло месяца.' + (up.length ? ' Будущие платежи уже вычтены: ' + esc(up.join(', ')) + '.' : '') + '</p></section>';
-  } else { const net = st.inc - st.exp; h += '<section class="card"><div class="lab">Итог месяца: доход минус расход</div><div class="big' + (net < 0 ? ' neg' : '') + '">' + esc(money(net, true)) + '</div><div class="sub">' + (has ? 'Операций: ' + st.n : 'За этот месяц операций нет') + '</div></section>'; }
-  const tiles = [['Доход', has ? st.inc : p.planInc], ['Расход', st.exp], ['Отложено', st.sav]].map(x => [x[0], money(x[1])]), tl = Math.max(...tiles.map(x => x[1].length)), tfs = tl <= 9 ? 17 : tl <= 10 ? 15 : tl <= 11 ? 13.5 : 12;
-  h += '<section class="stats">' + tiles.map(x => '<div class="stat"><span>' + x[0] + '</span><b style="font-size:' + tfs + 'px">' + esc(x[1]) + '</b></div>').join('') + '</section>';
-  h += '<section class="sect"><h2>План месяца</h2><div class="card"><dl class="kv"><dt>Доход по плану</dt><dd>' + esc(money(p.planInc)) + '</dd><dt>Платежи по кредитам</dt><dd>' + esc(money(-p.oblig)) + '</dd><dt>Накопления и инвестиции</dt><dd>' + esc(money(-p.inv)) + '</dd><dt>Постоянные расходы</dt><dd>' + esc(money(-p.fixExp)) + '</dd><dt><b>Бюджет на переменные траты</b></dt><dd><b>' + esc(money(p.varBudget)) + '</b></dd>' +
-    (p.fc != null ? '<dt>Прогноз переменных трат</dt><dd>' + esc(money(p.fc)) + '</dd><dt>Прогноз остатка</dt><dd><b class="' + (p.varBudget - p.fc < 0 ? 'neg' : 'pos') + '">' + esc(money(p.varBudget - p.fc, true)) + '</b></dd>' : '') + '</dl></div>' + (p.fc == null && p.isCur ? '<p class="note">Прогноз появится после пяти дней операций или одного полного месяца.</p>' : '') + '</section>';
+      '<p class="sub" style="margin:10px 0 0">Кольцо показывает, какая часть суммы на жизнь уже потрачена, точка на нём — сколько прошло ' + periodWord() + '.' + (p.cm.due > 0.5 ? ' Ещё не оплаченное обязательное уже вычтено: ' + esc(money(p.cm.due)) + '.' : '') + '</p></section>';
+  } else { const net = st.inc - st.exp; h += '<section class="card"><div class="lab">Итог ' + periodWord() + ': доход минус расход</div><div class="big' + (net < 0 ? ' neg' : '') + '">' + esc(money(net, true)) + '</div><div class="sub">' + (has ? 'Операций: ' + st.n : 'За этот период операций нет') + '</div></section>'; }
+  h += statTiles([['Доход', has || !p.started ? st.inc : p.planInc], ['Расход', st.exp], ['Отложено', st.sav]]);
+  if (act.length) {
+    const sim = debtSim(), q = queue(act), tot = act.reduce((a, l) => a + (+l.bal || 0), 0);
+    h += '<div class="group"><button type="button" class="rowi" data-act="tab" data-k="loans"><span class="tile" style="background:#ff3b30">' + ico('card') + '</span><span class="t"><b>Кредиты</b><small>' + (q.length ? 'Гасим: ' + esc(q[0].n) + (sim.qEnd ? ' · финиш очереди: ' + esc(monthYear(sim.qEnd)) : '') : 'Досрочно гасить нечего, платим по графику') + '</small></span><span class="v">' + esc(money(tot)) + '</span></button></div>';
+  }
+  if (p.started) {
+    const liv = +s.living || 0;
+    h += '<section class="sect"><h2>План ' + periodWord() + '</h2><div class="card"><dl class="kv">' + kv('Доход по плану', p.planInc) + (p.fixExp > 0.5 ? kv('Обязательные расходы', -p.fixExp) : '') + (p.oblig > 0.5 ? kv('Кредиты по графику', -p.oblig) : '') + (p.early > 0.5 ? kv('Резерв и досрочное погашение', -p.early) : '') + (p.inv > 0.5 ? kv('Накопления и инвестиции', -p.inv) : '') + (p.one > 0.5 ? kv('Разовые траты', -p.one) : '') + kv('Остаётся на жизнь', p.varBudget, 1) +
+      (p.fc != null ? kv('Прогноз трат на жизнь', p.fc) + '<dt>Прогноз остатка</dt><dd><b class="' + (p.varBudget - p.fc < 0 ? 'neg' : 'pos') + '">' + esc(money(p.varBudget - p.fc, true)) + '</b></dd>' : '') + '</dl></div>' +
+      (liv > 0 && p.varBudget < liv - 0.5 && (p.isCur || S.month > curPeriod()) ? '<p class="note">По плану на жизнь нужно ' + esc(money(liv)) + ', в этом периоде выходит на ' + esc(money(liv - p.varBudget)) + ' меньше. Разовые траты можно перенести или сократить на вкладке «Кредиты».</p>' : p.fc == null && p.isCur ? '<p class="note">Прогноз появится после пяти дней операций или одного полного периода.</p>' : '') + '</section>';
+  }
   const rows = Object.entries(st.by).sort((a, b) => b[1] - a[1]), max = Math.max(1, ...rows.map(r => Math.max(r[1], (cat(r[0]) || {}).b || 0)));
-  h += '<section class="sect"><h2>Расходы по категориям</h2>' + (rows.length ? '<div class="group">' + rows.map(r => { const c = cat(r[0]), b = c && c.b > 0 ? c.b : 0, over = b && r[1] > b; return '<button type="button" class="catrow" data-act="catOps" data-k="' + esc(r[0]) + '">' + catTile(r[0]) + '<span><span class="top"><span>' + esc(catName(r[0])) + '</span><span class="num">' + esc(money(r[1])) + '</span></span><span class="bar" style="display:block"><i class="' + (over ? 'over' : '') + '" style="width:' + (r[1] / max * 100).toFixed(1) + '%"></i>' + (b ? '<b style="left:' + (b / max * 100).toFixed(1) + '%"></b>' : '') + '</span>' + (b ? '<small class="' + (over ? 'over' : '') + '">' + (over ? 'Сверх лимита на ' + esc(money(r[1] - b)) : 'Лимит ' + esc(money(b)) + ', осталось ' + esc(money(b - r[1]))) + '</small>' : '') + '</span></button>'; }).join('') + '</div>' : '<div class="card empty"><span class="tile" style="background:var(--tint)">' + ico('file') + '</span><p>Расходов пока нет. Загрузи выписку из Kaspi или Forte, и они появятся здесь.</p><button type="button" class="btn" data-act="pick">Загрузить выписку</button></div>') + '</section>';
+  h += '<section class="sect"><h2>Расходы по категориям</h2>' + (rows.length ? '<div class="group">' + rows.map(r => { const c = cat(r[0]), b = c && c.b > 0 ? c.b : 0, over = b && r[1] > b; return '<button type="button" class="catrow" data-act="catOps" data-k="' + esc(r[0]) + '">' + catTile(r[0]) + '<span><span class="top"><span>' + esc(catName(r[0])) + '</span><span class="num">' + esc(money(r[1])) + '</span></span><span class="bar" style="display:block"><i class="' + (over ? 'over' : '') + '" style="width:' + (r[1] / max * 100).toFixed(1) + '%"></i>' + (b ? '<b style="left:' + (b / max * 100).toFixed(1) + '%"></b>' : '') + '</span>' + (b ? '<small class="' + (over ? 'over' : '') + '">' + (over ? 'Сверх лимита на ' + esc(money(r[1] - b)) : 'Лимит ' + esc(money(b)) + ', осталось ' + esc(money(b - r[1]))) + '</small>' : '') + '</span></button>'; }).join('') + '</div>' : '<div class="card empty"><span class="tile" style="background:var(--tint)">' + ico('file') + '</span><p>Расходов пока нет. Загрузи выписку из Kaspi или Forte либо добавь трату кнопкой «+».</p><button type="button" class="btn" data-act="pick">Загрузить выписку</button></div>') + '</section>';
+  const flow = (title, obj) => { const e = Object.entries(obj).filter(x => Math.abs(x[1]) > 0.5).sort((a, b) => b[1] - a[1]); return e.length ? '<section class="sect"><h2>' + title + '</h2><div class="group">' + e.map(r => '<button type="button" class="rowi" data-act="catOps" data-k="' + esc(r[0]) + '">' + catTile(r[0]) + '<span class="t"><b>' + esc(catName(r[0])) + '</b></span><span class="v">' + esc(money(r[1])) + '</span></button>').join('') + '</div></section>' : ''; };
+  h += flow('Приход денег', st.incBy) + flow('Отложено и накопления', st.savBy);
+  const accs = Object.entries(st.acc).filter(e => e[1].inc + e[1].exp > 0.5);
+  if (accs.length > 1 || (accs.length === 1 && accs[0][0])) h += '<section class="sect"><h2>По банкам и счетам</h2><div class="group">' + accs.sort((a, b) => b[1].exp - a[1].exp).map(e => '<button type="button" class="rowi" data-act="accOps" data-k="' + esc(e[0]) + '"><span class="tile" style="background:#5856d6">' + ico('card') + '</span><span class="t"><b>' + esc(accName(e[0]) || 'Счёт не указан') + '</b><small>приход ' + esc(money(e[1].inc)) + '</small></span><span class="v">' + esc(money(-e[1].exp)) + '</span></button>').join('') + '</div></section>';
   h += '<section class="sect"><h2>Доход и расход за полгода</h2><div class="card">' + trendSvg() + '</div></section>';
   const ins = insights(S.month);
   if (ins.length) h += '<section class="sect"><h2>Что заметно</h2><div class="group">' + ins.map(i => '<div class="ins ' + i.lvl + '"><i>' + (i.lvl === 'good' ? '✓' : i.lvl === 'info' ? 'i' : '!') + '</i><span>' + esc(i.t) + '</span></div>').join('') + '</div></section>';
   return h;
 }
 function vOps() {
-  let list = monthTx(S.month); const q = S.q.trim().toLowerCase();
+  const base = monthTx(S.month), st = stats(S.month); let list = base; const q = S.q.trim().toLowerCase();
   if (S.filter === 'exp') list = list.filter(t => t.a < 0); else if (S.filter === 'inc') list = list.filter(t => t.a > 0); else if (S.filter === 'new') list = list.filter(t => t.s === 'new' || !t.c);
   if (S.catFilter) list = list.filter(t => (t.c || 'none') === S.catFilter);
-  if (q) list = list.filter(t => (t.m + ' ' + catName(t.c) + ' ' + (t.note || '')).toLowerCase().includes(q));
+  if (S.accFilter != null) list = list.filter(t => (t.acc || '') === S.accFilter);
+  if (q) list = list.filter(t => (t.m + ' ' + catName(t.c) + ' ' + accName(t.acc) + ' ' + (t.note || '')).toLowerCase().includes(q));
   list.sort((a, b) => b.d.localeCompare(a.d) || b.a - a.a);
-  let h = head('Операции', true) + '<section class="sect" style="gap:10px"><input class="inp" id="q" type="search" placeholder="Поиск" value="' + esc(S.q) + '" data-inp="q" aria-label="Поиск операций"><div class="seg">' + [['all', 'Все'], ['exp', 'Расходы'], ['inc', 'Доходы'], ['new', 'Разобрать']].map(f => '<button type="button" class="' + (S.filter === f[0] ? 'on' : '') + '" data-act="filter" data-k="' + f[0] + '">' + f[1] + '</button>').join('') + '</div>' + (S.catFilter ? '<div class="chips"><button type="button" class="chip on" data-act="catClear">' + esc(catName(S.catFilter)) + ' ×</button></div>' : '') + '</section>';
-  if (!list.length) return h + '<div class="card empty"><span class="tile" style="background:#8e8e93">' + ico('list') + '</span><p>' + (monthTx(S.month).length ? 'По этому фильтру операций нет.' : 'В этом месяце операций пока нет.') + '</p><div class="row"><button type="button" class="btn" data-act="pick">Загрузить выписку</button><button type="button" class="btn sec" data-act="add">Добавить вручную</button></div></div>';
+  const used = S.settings.accounts.filter(a => base.some(t => t.acc === a.id));
+  let h = head('Операции', true) + statTiles([['Приход', st.inc], ['Расход', st.exp], ['Отложено', st.sav]]) + '<section class="sect" style="gap:10px"><input class="inp" id="q" type="search" placeholder="Поиск" value="' + esc(S.q) + '" data-inp="q" aria-label="Поиск операций"><div class="seg">' + [['all', 'Все'], ['exp', 'Расходы'], ['inc', 'Доходы'], ['new', 'Разобрать']].map(f => '<button type="button" class="' + (S.filter === f[0] ? 'on' : '') + '" data-act="filter" data-k="' + f[0] + '">' + f[1] + '</button>').join('') + '</div>' +
+    (used.length > 1 || S.accFilter != null || S.catFilter ? '<div class="chips">' + (S.catFilter ? '<button type="button" class="chip on" data-act="catClear">' + esc(catName(S.catFilter)) + ' ×</button>' : '') + (used.length > 1 || S.accFilter != null ? '<button type="button" class="chip' + (S.accFilter == null ? ' on' : '') + '" data-act="accF" data-k="*">Все счета</button>' + used.map(a => '<button type="button" class="chip' + (S.accFilter === a.id ? ' on' : '') + '" data-act="accF" data-k="' + esc(a.id) + '">' + esc(a.n) + '</button>').join('') : '') + '</div>' : '') + '</section>';
+  if (!list.length) return h + '<div class="card empty"><span class="tile" style="background:#8e8e93">' + ico('list') + '</span><p>' + (base.length ? 'По этому фильтру операций нет.' : 'В этом периоде операций пока нет.') + '</p><div class="row"><button type="button" class="btn" data-act="pick">Загрузить выписку</button><button type="button" class="btn sec" data-act="add">Добавить вручную</button></div></div>';
   let day = null, open = false;
   for (const t of list) {
     if (t.d !== day) { if (open) h += '</div></section>'; day = t.d; const sum = list.filter(x => x.d === day && kindOf(x) !== 'tr').reduce((a, x) => a + x.a, 0); h += '<section class="sect"><div class="day"><span>' + esc(dayLabel(day)) + '</span><span class="num">' + esc(money(sum, true)) + '</span></div><div class="group">'; open = true; }
@@ -687,17 +990,69 @@ function vPortfolio() {
   return h;
 }
 function vMore() {
-  const s = S.settings, rules = Object.keys(S.rules.map).length, standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const s = S.settings, rules = Object.keys(S.rules.map).length, standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true, act = s.loans.filter(isActive);
   const link = (icon, col, title, sub, act, k) => '<button type="button" class="rowi" data-act="' + act + '"' + (k ? ' data-k="' + k + '"' : '') + '><span class="tile" style="background:' + col + '">' + ico(icon) + '</span><span class="t"><b>' + title + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="chev">›</span></button>';
   let h = head('Ещё');
   if (PREVIEW) h += '<section class="card"><b>Это предпросмотр</b><p class="sub" style="margin:6px 0 0">Здесь можно оценить интерфейс. Иконка на экране «Домой», работа без сети, курс доллара и котировки включаются после размещения файлов на своём адресе: шаги описаны в файле README из архива.</p></section>';
   else if (!standalone) h += '<section class="card"><b>Установка на iPhone</b><p class="sub" style="margin:6px 0 0">Открой эту страницу в Safari, нажми «Поделиться» (в iOS 26 кнопка спрятана в меню «⋯») и выбери «На экран „Домой“». Приложение появится с собственной иконкой и будет открываться без браузера. Данные вноси уже в нём: у приложения с иконки своё хранилище, отдельное от Safari.</p></section>';
   h += '<section class="sect"><h2>Операции</h2><div class="group">' + link('file', '#007aff', 'Загрузить выписку', 'PDF, Excel или CSV из Kaspi и Forte', 'pick') + link('list', '#5856d6', 'Вставить текст выписки', '', 'paste') + link('repeat', '#34c759', 'Правила автокатегорий', 'Запомнено: ' + rules, 'rules') + link('gauge', '#ff9500', 'Лимиты по категориям', 'Задано: ' + s.cats.filter(c => c.b > 0).length, 'budgets') + '</div><p class="note">В Kaspi: Kaspi Gold → «Выписка» → период → «Поделиться» → сохранить PDF в «Файлы». Повторная загрузка того же периода не создаёт дублей.</p></section>';
-  h += '<section class="sect"><h2>Доход и план</h2><div class="group">' + s.income.map(i => '<div class="set"><span>' + esc(i.n) + '</span><input inputmode="numeric" id="inc-' + esc(i.id) + '" data-chg="income" data-id="' + esc(i.id) + '" value="' + esc(fmt(i.a || 0)) + '" aria-label="' + esc(i.n) + ', сумма в месяц"></div>').join('') + '<div class="set"><span>Откладывать в месяц</span><input inputmode="numeric" id="investPlan" data-chg="investPlan" value="' + esc(fmt(s.investPlan || 0)) + '"></div><div class="set"><span>Ставка депозита, %</span><input inputmode="decimal" id="depositRate" data-chg="depositRate" value="' + esc(String(s.depositRate).replace('.', ',')) + '"></div><button type="button" class="rowi noic act" data-act="incAdd"><span class="t"><b>Добавить источник дохода</b></span><span class="chev">›</span></button></div></section>';
-  h += '<section class="sect"><h2>Кредиты</h2><div class="group">' + s.loans.map(l => { const c = loanCalc(l, 0), d = +s.depositRate || 0; return '<button type="button" class="rowi" data-act="loan" data-id="' + esc(l.id) + '"><span class="tile" style="background:#8e8e93">' + ico('bank') + '</span><span class="t"><b>' + esc(l.n) + '</b><small>' + (+l.rate > 0 ? 'ГЭСВ ' + pct(+l.rate) + (c && isFinite(c.n) ? ' · ещё ' + c.n + ' мес.' : '') + ' · ' + (+l.rate > d + 1 ? 'досрочно гасить выгоднее депозита' : +l.rate < d - 1 ? 'депозит выгоднее досрочного погашения' : 'ставка близка к депозиту') : 'Укажи остаток и ставку') + '</small></span><span class="v">' + esc(money(l.pay || 0)) + '</span></button>'; }).join('') + '<button type="button" class="rowi noic act" data-act="loan"><span class="t"><b>Добавить кредит</b></span><span class="chev">›</span></button></div></section>';
+  h += '<section class="sect"><h2>Доход и план</h2><div class="group">' + s.income.map(i => '<div class="set"><span>' + esc(i.n) + '</span><input inputmode="numeric" id="inc-' + esc(i.id) + '" data-chg="income" data-id="' + esc(i.id) + '" value="' + esc(fmt(i.a || 0)) + '" aria-label="' + esc(i.n) + ', сумма в месяц"></div>').join('') + '<div class="set"><span>День зарплаты</span><input inputmode="numeric" id="payday" data-chg="payday" value="' + payday() + '" aria-label="День зарплаты, число месяца"></div><div class="set"><span>На жизнь в месяц</span><input inputmode="numeric" id="living" data-chg="living" placeholder="не задано" value="' + (+s.living > 0 ? esc(fmt(s.living)) : '') + '"></div><div class="set"><span>Откладывать в месяц</span><input inputmode="numeric" id="investPlan" data-chg="investPlan" value="' + esc(fmt(s.investPlan || 0)) + '"></div><div class="set"><span>Ставка депозита, %</span><input inputmode="decimal" id="depositRate" data-chg="depositRate" value="' + esc(String(s.depositRate).replace('.', ',')) + '"></div><button type="button" class="rowi noic act" data-act="incAdd"><span class="t"><b>Добавить источник дохода</b></span><span class="chev">›</span></button></div><p class="note">День зарплаты 1 означает учёт по календарным месяцам. Любой другой день переводит обзор и бюджет на периоды «от зарплаты до зарплаты».</p></section>';
+  h += '<section class="sect"><h2>Кредиты и обязательные расходы</h2><div class="group">' + link('card', '#ff3b30', 'Кредиты и план погашения', act.length ? 'Активных: ' + act.length + ' · осталось ' + esc(money(act.reduce((a, l) => a + (+l.bal || 0), 0))) : 'Пока не добавлены', 'tab', 'loans') + link('flag', '#34c759', 'Загрузить личный план', 'Файл с доходом, кредитами и обязательными расходами', 'pick') + '</div></section>';
   h += '<section class="sect"><h2>Котировки</h2><div class="group"><div class="set"><span>Курс доллара, ₸</span><input inputmode="decimal" id="usd" data-chg="usd" value="' + esc(String(s.usd).replace('.', ',')) + '"></div><div class="set"><span>Ключ Finnhub</span><input id="finnhub" data-chg="finnhub" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="не задан" value="' + esc(s.finnhub || '') + '" style="width:168px;text-align:left;font-family:var(--f)"></div><button type="button" class="rowi noic act" data-act="quotes"><span class="t"><b>Обновить курс и цены</b></span><span class="chev">›</span></button></div><p class="note">Курс доллара обновляется сам. Для цен акций и ETF США нужен бесплатный ключ с finnhub.io: он хранится только на этом устройстве. Бумаги KASE и AIX и остатки депозитов обновляются вручную.</p></section>';
-  h += '<section class="sect"><h2>Справочники</h2><div class="group">' + link('box', '#30b0c7', 'Добавить счёт', 'Сейчас: ' + esc(s.accounts.map(a => a.n).join(', ')), 'accAdd') + link('dots', '#8e8e93', 'Новая категория расходов', '', 'catAdd') + '</div></section>';
+  h += '<section class="sect"><h2>Справочники</h2><div class="group">' + link('card', '#30b0c7', 'Банки и счета', esc(s.accounts.map(a => a.n).join(', ')), 'accs') + link('dots', '#8e8e93', 'Категории', 'Расходов: ' + s.cats.filter(c => c.k === 'exp').length + ' · доходов: ' + s.cats.filter(c => c.k === 'inc').length + ' · накоплений: ' + s.cats.filter(c => c.k === 'sav').length, 'cats') + '</div></section>';
   h += '<section class="sect"><h2>Данные</h2><div class="group">' + link('down', '#34c759', 'Резервная копия', 'Сохранить все данные в файл', 'export', 'json') + link('file', '#32ade6', 'Операции в CSV', '', 'export', 'csv') + link('undo', '#ff9500', 'Восстановить из копии', '', 'pick') + (allTx().length ? '' : link('play', '#5e5ce6', 'Показать на демо-данных', '', 'demo')) + link('trash', '#ff3b30', 'Стереть всё', '', 'wipe') + '</div><p class="note">Данные хранятся только на этом устройстве и никуда не отправляются. В сеть уходят лишь запросы курса доллара и цен по тикерам. Раз в месяц сохраняй резервную копию: при удалении приложения с экрана «Домой» данные стираются.</p></section>';
+  return h;
+}
+const rateLabel = l => l.rate == null || l.rate === '' ? 'ставка не указана' : +l.rate === 0 ? 'без процентов' : +l.rate > 46 ? 'выше 45% годовых' : '≈' + Math.round(+l.rate) + '% годовых';
+function lineSub(x, p) {
+  const D = S.settings.debt; let t = '';
+  if (x.kind === 'sched') { const ls = S.settings.loans.filter(l => bankOf(l) === x.bank && (isActive(l) || (D.done[p] || {})[x.id])), due = ls.filter(isActive).map(l => dueDate(l, p)).sort()[0]; t = (due && due !== pStart(p) ? 'до ' + dayLabel(due) : 'обязательные платежи'); }
+  else if (x.kind === 'extra') t = (x.targets || []).map(g => g.n + ': ' + money(g.a) + (g.closed ? ', закрываем' : '')).join('; ') || 'в первый кредит очереди';
+  else if (x.kind === 'reserve') t = 'отдельно от трат' + (D.reserve && D.reserve.goal ? ' · накоплено ' + money(+D.cushion || 0) + ' из ' + money(D.reserve.goal) : '');
+  else if (x.kind === 'one') t = 'разовая трата · ' + catName(x.c);
+  else if (x.kind === 'inv') t = 'по плану';
+  else t = catName(x.c);
+  if (!x.done && x.cov > 0.5) t += ' · в операциях ' + money(x.cov);
+  return t;
+}
+function vLoans() {
+  const s = S.settings, D = s.debt, all = s.loans, act = all.filter(isActive), cur = curPeriod();
+  const link = (icon, col, title, sub, a, k) => '<button type="button" class="rowi" data-act="' + a + '"' + (k ? ' data-k="' + k + '"' : '') + '><span class="tile" style="background:' + col + '">' + ico(icon) + '</span><span class="t"><b>' + title + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="chev">›</span></button>';
+  let h = head('Кредиты');
+  if (!all.length && !s.fixed.length) return h + '<div class="card empty"><span class="tile" style="background:#ff3b30">' + ico('card') + '</span><p>Здесь будут кредиты, очередь досрочного погашения и список того, что уходит с каждой зарплаты.</p><div class="row"><button type="button" class="btn" data-act="loan">Добавить кредит</button><button type="button" class="btn sec" data-act="pick">Загрузить личный план</button></div></div><p class="note">Личный план — файл с доходом, кредитами и обязательными расходами. Его можно загрузить один раз, дальше всё правится прямо здесь.</p>';
+  const sim = debtSim(), base = debtSim(true), q = queue(act), known = act.filter(l => l.bal != null), total = known.reduce((a, l) => a + +l.bal, 0), qSum = q.reduce((a, l) => a + +l.bal, 0), payM = act.reduce((a, l) => a + (+l.pay || 0), 0), save = Math.max(0, base.interest - sim.interest);
+  if (act.length) {
+    const b0 = D.base && +D.base.total > 0 ? +D.base.total : 0, paid = b0 ? Math.max(0, b0 - total) : 0;
+    h += '<section class="card"><div class="lab">Осталось выплатить</div><div class="big">' + esc(money(total)) + '</div>' + (b0 ? '<div class="bar big"><i style="width:' + Math.min(100, paid / b0 * 100).toFixed(1) + '%"></i></div><div class="sub" style="margin-top:6px">Погашено ' + esc(money(paid)) + ' из ' + esc(money(b0)) + ' · ' + pct(paid / b0 * 100) + '</div>' : '') +
+      '<div class="pills">' + (sim.qEnd ? '<span class="pill ok">Дорогие закроются: ' + esc(monthYear(sim.qEnd)) + '</span>' : '') + (save > 1000 ? '<span class="pill">Экономия на процентах ≈ ' + esc(money(Math.round(save / 1000) * 1000)) + '</span>' : '') + '</div>' +
+      '<dl class="kv" style="margin-top:14px"><dt>В очереди на досрочное</dt><dd>' + esc(money(qSum)) + '</dd><dt>Платим по графику</dt><dd>' + esc(money(total - qSum)) + '</dd><dt>Платежи в месяц сейчас</dt><dd>' + esc(money(payM)) + '</dd><dt>Проценты впереди по графику</dt><dd>' + esc(money(base.interest)) + '</dd>' + (save > 1000 ? '<dt>Проценты по плану</dt><dd>' + esc(money(sim.interest)) + '</dd>' : '') + '</dl></section>';
+  }
+  /* чек-лист зарплаты */
+  let p = S.cyc || focusCycle(); if (p < cur) p = cur;
+  const cm = commitments(p, stats(p)), can = p === cur || p === focusCycle(), row = cycleRow(p), inc = s.income.reduce((a, i) => a + (+i.a || 0), 0), liv = +s.living || 0;
+  const sumK = k => cm.list.reduce((a, x) => a + (k.includes(x.kind) ? x.a : 0), 0), left = inc - cm.total, doneN = cm.list.filter(x => x.paid).length;
+  h += '<section class="sect"><div class="cyc"><h2>' + esc(cycTitle(p)) + (p.slice(0, 4) !== today().slice(0, 4) ? ' ' + p.slice(0, 4) : '') + '</h2><span><button type="button" data-act="cyc" data-k="-1" aria-label="Предыдущая зарплата"' + (p <= cur ? ' disabled' : '') + '>‹</button><button type="button" data-act="cyc" data-k="1" aria-label="Следующая зарплата">›</button></span></div>';
+  if (!cm.list.length) h += '<div class="card"><p class="sub" style="margin:0">На этот период обязательных платежей нет.</p></div>';
+  else h += '<div class="group">' + cm.list.map(x => '<' + (can ? 'button type="button" data-act="tick" data-p="' + p + '" data-k="' + esc(x.id) + '" aria-pressed="' + (x.done ? 'true' : 'false') + '"' : 'div') + ' class="rowi tk' + (x.paid ? ' done' : '') + '"><span class="ck' + (x.done ? ' on' : x.paid ? ' auto' : '') + '">' + (x.paid ? ico('check') : '') + '</span><span class="t"><b>' + esc(x.n) + '</b><small>' + esc(lineSub(x, p)) + '</small></span><span class="v">' + esc(money(x.a)) + '</span></' + (can ? 'button' : 'div') + '>').join('') + '</div>';
+  h += '<div class="card"><dl class="kv"><dt>' + (payday() > 1 ? 'Зарплата' : 'Доход') + '</dt><dd>' + esc(money(inc)) + '</dd>' + (sumK(['fix', 'avg', 'inv']) ? '<dt>Обязательные расходы</dt><dd>' + esc(money(-sumK(['fix', 'avg', 'inv']))) + '</dd>' : '') + (sumK(['sched']) ? '<dt>Кредиты по графику</dt><dd>' + esc(money(-sumK(['sched']))) + '</dd>' : '') + (sumK(['reserve']) ? '<dt>Резерв</dt><dd>' + esc(money(-sumK(['reserve']))) + '</dd>' : '') + (sumK(['extra']) ? '<dt>Досрочное погашение</dt><dd>' + esc(money(-sumK(['extra']))) + '</dd>' : '') + (sumK(['one']) ? '<dt>Разовые траты</dt><dd>' + esc(money(-sumK(['one']))) + '</dd>' : '') + '<dt><b>Остаётся на жизнь</b></dt><dd><b class="' + (left < 0 ? 'neg' : '') + '">' + esc(money(left)) + '</b></dd><dt>Это в неделю</dt><dd>' + esc(money(left / (pDays(p) / 7))) + '</dd></dl>' +
+    (liv > 0 && left < liv - 0.5 ? '<div style="margin-top:12px"><span class="pill crit">На ' + esc(money(liv - left)) + ' меньше плана на жизнь</span></div><p class="sub" style="margin:8px 0 0">План на жизнь ' + esc(money(liv)) + '. Чтобы выйти на него, перенеси или сократи разовые траты ниже. Новый кредит под это брать не нужно: он дороже любой из этих трат.</p>' : liv > 0 && row && row.spare > 0.5 && !row.extra ? '<p class="sub" style="margin:10px 0 0">Сверх плана на жизнь остаётся ' + esc(money(row.spare)) + ': это в подушку и инвестиции.</p>' : '') +
+    (can && cm.list.length ? '<p class="sub" style="margin:10px 0 0">Отмечено ' + doneN + ' из ' + cm.list.length + '. Отметка платежа по кредитам сразу уменьшает остатки ниже; снять её можно повторным нажатием.</p>' : '') + '</div></section>';
+  /* очередь */
+  const lrow = (l, i) => { const e = sim.ends[l.id]; return '<button type="button" class="rowi" data-act="loanView" data-id="' + esc(l.id) + '">' + (i ? '<span class="tile round qn' + (i === 1 ? ' first' : '') + '">' + i + '</span>' : '<span class="tile" style="background:#8e8e93">' + ico(+l.rate === 0 && l.rate != null ? 'cart' : 'bank') + '</span>') + '<span class="t"><b>' + esc(l.n) + (i === 1 ? '<span class="tag new">гасим сейчас</span>' : '') + '</b><small>' + esc(rateLabel(l)) + (+l.pay > 0 ? ' · ' + esc(money(l.pay)) + ' в мес.' : '') + (e ? ' · закрытие: ' + MS[+e.slice(5) - 1] + ' ' + e.slice(0, 4) : '') + '</small></span><span class="v">' + (l.bal == null ? '—' : esc(money(l.bal))) + '</span></button>'; };
+  const rest = act.filter(l => !q.includes(l)), closed = all.filter(l => !isActive(l));
+  if (q.length) h += '<section class="sect"><h2>Очередь досрочного погашения</h2><div class="group">' + q.map((l, i) => lrow(l, i + 1)).join('') + '</div><p class="note">Всё свободное сверх суммы на жизнь идёт в кредит № 1. Когда он закрыт, его платёж и досрочная сумма переходят к следующему.</p></section>';
+  if (rest.length) h += '<section class="sect"><h2>Платим по графику</h2><div class="group">' + rest.map(l => lrow(l, 0)).join('') + '</div>' + (q.length ? '<p class="note">Эти кредиты дешёвые или без процентов: досрочно их гасить невыгодно, пока есть дорогие.</p>' : '') + '</section>';
+  /* план по зарплатам */
+  if (act.length) {
+    const from = s.planFrom && s.planFrom > cur ? s.planFrom : cur, i0 = sim.rows.findIndex(r => r.p >= from), iEnd = sim.qEnd ? sim.rows.findIndex(r => r.p === sim.qEnd) + 3 : i0 + 8, rsAll = sim.rows.slice(Math.max(0, i0), Math.max(i0 + 1, iEnd + 1)), rs = rsAll.slice(0, 14);
+    h += '<section class="sect"><h2>План по зарплатам</h2><div class="group">' + rs.map(r => { const bits = ['по графику ' + money(r.schedTotal)]; if (r.reserve > 0.5) bits.push('резерв ' + money(r.reserve)); if (r.extra > 0.5) bits.push('досрочно ' + money(r.extra) + ' → ' + r.targets.slice(0, 2).map(t => t.n + (t.closed ? ' ✓' : '')).join(', ') + (r.targets.length > 2 ? ' и ещё ' + (r.targets.length - 2) : '')); if (r.short > 0.5) bits.push('на жизнь ' + money(r.living)); else if (r.spare > 0.5 && !r.extra) bits.push('свободно сверху ' + money(r.spare)); return '<button type="button" class="rowi noic' + (r.p === p ? ' sel' : '') + '" data-act="cycPick" data-k="' + r.p + '"><span class="t"><b>' + esc(dayLabel(pStart(r.p)) + ' ' + r.p.slice(0, 4)) + '</b><small>' + esc(bits.join(' · ')) + '</small></span><span class="v">' + (r.expLeft > 0.5 ? esc(money(r.expLeft)) + '<small>в очереди</small>' : sim.hasQ ? '<span class="pos">очередь закрыта</span>' : esc(money(r.allLeft))) + '</span></button>'; }).join('') + '</div><p class="note">' + (rsAll.length > rs.length ? 'Показаны первые ' + rs.length + ' периодов из ' + rsAll.length + '. ' : '') + (q.length && !liv ? 'Задай ниже сумму «На жизнь в месяц», и приложение посчитает, сколько можно гасить досрочно. ' : '') + 'Расчёт живой: меняется, когда обновляешь остатки, сумму на жизнь, обязательные или разовые траты. Проценты считаются по оценке ставки, поэтому суммы приблизительные.</p></section>';
+  }
+  if (D.rules.length) h += '<section class="sect"><h2>Что решили</h2><div class="card"><ol class="steps">' + D.rules.map(r => '<li>' + esc(r) + '</li>').join('') + '</ol></div></section>';
+  h += '<section class="sect"><h2>Обязательные расходы каждый месяц</h2><div class="group">' + s.fixed.map(f => '<button type="button" class="rowi" data-act="fixed" data-id="' + esc(f.id) + '">' + catTile(f.c) + '<span class="t"><b>' + esc(f.n) + '</b><small>' + esc(catName(f.c)) + '</small></span><span class="v">' + esc(money(f.a)) + '</span></button>').join('') + '<button type="button" class="rowi noic act" data-act="fixed"><span class="t"><b>Добавить обязательный расход</b></span><span class="chev">›</span></button></div>' + (s.fixed.length ? '<p class="note">Итого ' + esc(money(s.fixed.reduce((a, f) => a + (+f.a || 0), 0))) + ' в месяц. Эти суммы вычитаются из зарплаты раньше трат на жизнь.</p>' : '') + '</section>';
+  const ones = D.oneoff.filter(o => o.p >= cur).sort((a, b) => a.p.localeCompare(b.p));
+  h += '<section class="sect"><h2>Разовые траты</h2><div class="group">' + ones.map(o => '<button type="button" class="rowi" data-act="one" data-id="' + esc(o.id) + '">' + catTile(o.c || 'other') + '<span class="t"><b>' + esc(o.n) + '</b><small>' + esc(cycTitle(o.p).toLowerCase()) + ' · ' + esc(catName(o.c || 'other')) + '</small></span><span class="v">' + esc(money(o.a)) + '</span></button>').join('') + '<button type="button" class="rowi noic act" data-act="one"><span class="t"><b>Добавить разовую трату</b></span><span class="chev">›</span></button></div></section>';
+  if (closed.length) h += '<section class="sect"><h2>Закрыты</h2><div class="group">' + closed.map(l => '<button type="button" class="rowi" data-act="loanView" data-id="' + esc(l.id) + '"><span class="tile" style="background:var(--good)">' + ico('check') + '</span><span class="t"><b>' + esc(l.n) + '</b><small>' + (l.closed ? 'закрыт ' + esc(dayLabel(l.closed)) : 'остаток 0') + '</small></span><span class="chev">›</span></button>').join('') + '</div></section>';
+  h += '<section class="sect"><h2>Настройка плана</h2><div class="group"><div class="set"><span>На жизнь в месяц</span><input inputmode="numeric" id="living" data-chg="living" placeholder="не задано" value="' + (liv > 0 ? esc(fmt(liv)) : '') + '"></div><div class="set"><span>День зарплаты</span><input inputmode="numeric" id="payday" data-chg="payday" value="' + payday() + '"></div>' + link('card', '#ff3b30', 'Добавить кредит', '', 'loan') + link('file', '#007aff', 'Обновить остатки из справки Kaspi', 'PDF «Справка о задолженности» из приложения банка', 'pick') + link('flag', '#34c759', 'Загрузить личный план', 'Заменит доход, кредиты и обязательные расходы', 'pick') + '</div><p class="note">Это расчёт для самопроверки, а не финансовая консультация. Точные суммы досрочного погашения показывает приложение банка в день платежа.</p></section>';
   return h;
 }
 
@@ -725,7 +1080,7 @@ function onboard() {
     '<div class="row"><button type="button" class="btn" data-act="obSave">Сохранить</button><button type="button" class="btn ghost" data-act="obSkip">Позже</button></div>' + (allTx().length ? '' : '<div class="row"><button type="button" class="btn sec" data-act="demo">Посмотреть на демо-данных</button></div>'));
 }
 function plusSheet() {
-  sheet('<h3>Добавить</h3><div class="group"><button type="button" class="rowi" data-act="add"><span class="tile" style="background:#ff9500">' + ico('cart') + '</span><span class="t"><b>Расход или доход</b><small>Одна операция вручную</small></span><span class="chev">›</span></button><button type="button" class="rowi" data-act="pick"><span class="tile" style="background:#007aff">' + ico('file') + '</span><span class="t"><b>Выписка из банка</b><small>PDF, Excel или CSV</small></span><span class="chev">›</span></button><button type="button" class="rowi" data-act="trade"><span class="tile" style="background:#34c759">' + ico('chart') + '</span><span class="t"><b>Сделка в портфеле</b><small>Покупка, продажа, депозит, дивиденд</small></span><span class="chev">›</span></button></div>');
+  sheet('<h3>Добавить</h3><div class="group"><button type="button" class="rowi" data-act="add"><span class="tile" style="background:#ff9500">' + ico('cart') + '</span><span class="t"><b>Расход или доход</b><small>Одна операция вручную</small></span><span class="chev">›</span></button><button type="button" class="rowi" data-act="pick"><span class="tile" style="background:#007aff">' + ico('file') + '</span><span class="t"><b>Выписка из банка</b><small>PDF, Excel или CSV</small></span><span class="chev">›</span></button><button type="button" class="rowi" data-act="trade"><span class="tile" style="background:#34c759">' + ico('chart') + '</span><span class="t"><b>Сделка в портфеле</b><small>Покупка, продажа, депозит, дивиденд</small></span><span class="chev">›</span></button><button type="button" class="rowi" data-act="tab" data-k="loans"><span class="tile" style="background:#ff3b30">' + ico('card') + '</span><span class="t"><b>Зарплата и кредиты</b><small>Отметить платежи, внести досрочно</small></span><span class="chev">›</span></button></div>');
 }
 function posSheet(t) {
   const pf = pfCalc(), p = pf.list.find(x => x.t === t); if (!p) return;
@@ -737,7 +1092,7 @@ function posSheet(t) {
     '<div class="sect"><h2>Сделки</h2><div class="group">' + tr.map(x => '<button type="button" class="rowi noic" data-act="tradeEdit" data-id="' + esc(x.id) + '"><span class="t"><b>' + (x.side === 'buy' ? (x.cls === 'dep' ? 'Пополнение' : 'Покупка') : x.side === 'sell' ? (x.cls === 'dep' ? 'Снятие' : 'Продажа') : 'Выплата') + '</b><small>' + esc(dayLabel(x.d)) + ' ' + esc(x.d.slice(0, 4)) + (+x.price === 1 ? '' : ' · ' + esc((+x.qty).toLocaleString('ru-RU')) + ' × ' + esc((+x.price).toLocaleString('ru-RU')) + ' ' + esc(x.cur)) + '</small></span><span class="v">' + esc(money((x.side === 'buy' ? -1 : 1) * x.qty * x.price * (+x.fx || fx(x.cur)), true)) + '</span></button>').join('') + '</div></div>');
 }
 function budgetsSheet() {
-  sheet('<h3>Лимиты на месяц</h3><p class="muted">Пустое поле означает «без лимита». Превышение будет видно на экране «Обзор».</p><div class="list">' + S.settings.cats.filter(c => c.k === 'exp').map(c => '<div class="set"><span>' + esc(c.n) + '</span><input inputmode="numeric" id="b-' + esc(c.id) + '" data-chg="budget" data-id="' + esc(c.id) + '" placeholder="без лимита" value="' + (c.b > 0 ? esc(fmt(c.b)) : '') + '" aria-label="Лимит: ' + esc(c.n) + '"></div>').join('') + '</div><div class="row"><button type="button" class="btn" data-act="close">Готово</button></div>');
+  sheet('<h3>Лимиты на период</h3><p class="muted">Пустое поле означает «без лимита». Превышение будет видно на экране «Обзор».</p><div class="list">' + S.settings.cats.filter(c => c.k === 'exp').map(c => '<div class="set"><span>' + esc(c.n) + '</span><input inputmode="numeric" id="b-' + esc(c.id) + '" data-chg="budget" data-id="' + esc(c.id) + '" placeholder="без лимита" value="' + (c.b > 0 ? esc(fmt(c.b)) : '') + '" aria-label="Лимит: ' + esc(c.n) + '"></div>').join('') + '</div><div class="row"><button type="button" class="btn" data-act="close">Готово</button></div>');
 }
 
 /* ---------- окна ---------- */
@@ -749,24 +1104,34 @@ const field = (id, label, attrs, val) => '<label class="field" for="' + id + '">
 const selectF = (id, label, opts, val) => '<label class="field" for="' + id + '">' + label + '<select id="' + id + '">' + opts.map(o => '<option value="' + esc(o[0]) + '"' + (o[0] === val ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('') + '</select></label>';
 let ED = null;
 function txSheet(t) {
-  ED = t ? {id: t.id, om: ym(t.d), sign: t.a > 0 ? 1 : -1, c: t.c || t.g || null, isNew: false} : {id: null, om: null, sign: -1, c: null, isNew: true};
+  const used = {}, accs = S.settings.accounts; for (const x of allTx()) if (x.c && x.s !== 'new') used[x.c] = (used[x.c] || 0) + 1;
+  ED = t ? {id: t.id, om: ym(t.d), sign: t.a > 0 ? 1 : -1, c: t.c || t.g || null, isNew: false, acc: t.acc} : {id: null, om: null, sign: -1, c: null, isNew: true, acc: S.settings.lastAcc};
+  if (!accs.some(a => a.id === ED.acc)) ED.acc = (accs[0] || {}).id;
   const kinds = () => ED.sign < 0 ? ['exp', 'sav', 'tr'] : ['inc', 'sav', 'tr'];
-  const body = () => '<h3>' + (ED.isNew ? 'Новая операция' : 'Операция') + '</h3><div class="seg"><button type="button" class="' + (ED.sign < 0 ? 'on' : '') + '" data-act="edSign" data-k="-1">Расход</button><button type="button" class="' + (ED.sign > 0 ? 'on' : '') + '" data-act="edSign" data-k="1">Доход</button></div>' +
-    field('edA', 'Сумма, ₸', 'class="amt" inputmode="decimal" placeholder="0"', ED.a != null ? ED.a : t ? String(Math.abs(t.a)).replace('.', ',') : '') + field('edM', 'Название', 'placeholder="Магазин, получатель или заметка"', ED.m != null ? ED.m : t ? t.m : '') +
-    '<div class="chips">' + S.settings.cats.filter(c => kinds().includes(c.k)).map(c => '<button type="button" class="chip' + (ED.c === c.id ? ' on' : '') + '" data-act="edCat" data-k="' + esc(c.id) + '">' + esc(c.n) + '</button>').join('') + '</div>' +
-    '<div class="grid2">' + field('edD', 'Дата', 'type="date"', ED.d || (t ? t.d : today())) + selectF('edAcc', 'Счёт', S.settings.accounts.map(a => [a.id, a.n]), ED.acc || (t ? t.acc : (S.settings.accounts[0] || {}).id)) + '</div>' +
-    '<div class="row"><button type="button" class="btn" data-act="edSave">Сохранить</button>' + (ED.isNew ? '' : '<button type="button" class="btn danger" data-act="edDel">Удалить</button>') + '<button type="button" class="btn ghost" data-act="close">Отмена</button></div>';
-  ED.redraw = () => { const g = id => ($('#' + id) || {}).value; if ($('#edA')) { ED.a = g('edA'); ED.m = g('edM'); ED.d = g('edD'); ED.acc = g('edAcc'); } sheet(body(), true); };
+  const body = () => {
+    const all = S.settings.cats.filter(c => kinds().includes(c.k)).map((c, i) => ({c, i})).sort((a, b) => (used[b.c.id] || 0) - (used[a.c.id] || 0) || a.i - b.i).map(x => x.c);
+    let show = ED.all || all.length <= 12 ? all : all.slice(0, 11);
+    if (ED.c && !show.some(c => c.id === ED.c)) { const c = all.find(c => c.id === ED.c); if (c) show = show.concat(c); }
+    return '<h3>' + (ED.isNew ? 'Новая операция' : 'Операция') + '</h3><div class="seg"><button type="button" class="' + (ED.sign < 0 ? 'on' : '') + '" data-act="edSign" data-k="-1">Расход</button><button type="button" class="' + (ED.sign > 0 ? 'on' : '') + '" data-act="edSign" data-k="1">Доход</button></div>' +
+      field('edA', 'Сумма, ₸', 'class="amt" inputmode="decimal" placeholder="0"', ED.a != null ? ED.a : t ? String(Math.abs(t.a)).replace('.', ',') : '') + field('edM', 'Название', 'placeholder="Магазин, получатель или заметка"', ED.m != null ? ED.m : t ? t.m : '') +
+      '<div class="lab2">Банк или счёт</div><div class="chips">' + accs.map(a => '<button type="button" class="chip' + (ED.acc === a.id ? ' on' : '') + '" data-act="edAcc" data-k="' + esc(a.id) + '">' + esc(a.n) + '</button>').join('') + '</div>' +
+      '<div class="lab2">Категория</div><div class="catgrid">' + show.map(c => '<button type="button" class="catbtn' + (ED.c === c.id ? ' on' : '') + '" data-act="edCat" data-k="' + esc(c.id) + '">' + catTile(c.id) + '<span>' + esc(c.n) + '</span></button>').join('') + (show.length < all.length ? '<button type="button" class="catbtn" data-act="edAll"><span class="tile" style="background:#c7c7cc">' + ico('dots') + '</span><span>Все категории</span></button>' : '') + '</div>' +
+      field('edD', 'Дата', 'type="date"', ED.d || (t ? t.d : today())) +
+      '<div class="row"><button type="button" class="btn" data-act="edSave">Сохранить</button>' + (ED.isNew ? '' : '<button type="button" class="btn danger" data-act="edDel">Удалить</button>') + '<button type="button" class="btn ghost" data-act="close">Отмена</button></div>';
+  };
+  ED.redraw = () => { const g = id => ($('#' + id) || {}).value; if ($('#edA')) { ED.a = g('edA'); ED.m = g('edM'); ED.d = g('edD'); } const sc = ($('#sheet .panel') || {}).scrollTop || 0; sheet(body(), true); const pn = $('#sheet .panel'); if (pn) pn.scrollTop = sc; };
   sheet(body()); if (ED.isNew) setTimeout(() => { const a = $('#edA'); if (a) a.focus(); }, 60);
 }
 function txSave() {
   const a = Math.abs(num($('#edA').value)), m = $('#edM').value.trim(), d = $('#edD').value || today();
   if (!(a > 0)) return toast('Укажи сумму больше нуля.');
-  const old = ED.id && S.months[ED.om] ? S.months[ED.om].tx[ED.id] : {}, t = Object.assign({}, old, {id: ED.id || uid(), d, a: ED.sign * a, m: m || catName(ED.c), acc: $('#edAcc').value});
+  const old = ED.id && S.months[ED.om] ? S.months[ED.om].tx[ED.id] : {}, t = Object.assign({}, old, {id: ED.id || uid(), d, a: ED.sign * a, m: m || catName(ED.c), acc: ED.acc});
   if (ED.c) { t.c = ED.c; t.s = 'ok'; delete t.g; } else { delete t.c; t.s = 'new'; }
   if (ED.isNew) t.src = 'manual';
-  putTx(t, ED.om); S.month = ym(d); closeSheet(); render();
+  if (S.settings.lastAcc !== ED.acc) { S.settings.lastAcc = ED.acc; Store.save('meta/settings'); }
+  putTx(t, ED.om); S.month = txPeriod(t); closeSheet(); render();
 }
+
 let TR = null;
 function tradeSheet(t) { TR = t ? clone(t) : {id: null, d: today(), side: 'buy', cls: 'etf', cur: 'USD', venue: 'foreign', qty: '', price: '', fee: '', n: '', t: ''}; drawTrade(); }
 function readTrade() { for (const k of [['side','trSide'],['t','trT'],['n','trN'],['cls','trCls'],['cur','trCur'],['qty','trQ'],['price','trP'],['fee','trF'],['d','trD'],['venue','trV']]) { const e = $('#' + k[1]); if (e) TR[k[0]] = e.value; } }
@@ -804,11 +1169,44 @@ function targetsSheet() {
 }
 let LN = null;
 function loanSheet(l) {
-  LN = l ? clone(l) : {id: null, n: '', pay: '', bal: '', rate: ''};
-  const c = l && loanCalc(l, 0), c2 = l && loanCalc(l, 50000);
-  sheet('<h3>' + (l ? 'Кредит' : 'Новый кредит') + '</h3>' + field('lnN', 'Название', 'placeholder="Kaspi кредит, ипотека"', LN.n) + '<div class="grid2">' + field('lnP', 'Платёж в месяц, ₸', 'inputmode="numeric"', LN.pay || '') + field('lnB', 'Остаток долга, ₸', 'inputmode="numeric"', LN.bal || '') + '</div>' + field('lnR', 'ГЭСВ, % годовых (есть в договоре и в приложении банка)', 'inputmode="decimal"', LN.rate || '') +
-    (c && isFinite(c.n) && +l.rate > 0 ? '<dl class="kv"><dt>Осталось платить</dt><dd>' + c.n + ' мес.</dd><dt>Переплата до конца срока</dt><dd>' + esc(money(c.interest)) + '</dd>' + (c2 && isFinite(c2.n) ? '<dt>Если добавлять по 50 000 ₸ в месяц</dt><dd>' + c2.n + ' мес.</dd><dt>Экономия на процентах</dt><dd>' + esc(money(c.interest - c2.interest)) + '</dd>' : '') + '</dl>' : '') +
+  LN = l ? clone(l) : {id: null, n: '', bank: '', pay: '', bal: '', rate: '', left: '', due: '', q: ''};
+  sheet('<h3>' + (l ? 'Изменить кредит' : 'Новый кредит') + '</h3>' + field('lnN', 'Название', 'placeholder="Kaspi наличными, рассрочка, ипотека"', LN.n) + field('lnK', 'Банк', 'placeholder="Kaspi, Forte, Halyk"', LN.bank || '') + '<div class="grid2">' + field('lnP', 'Платёж в месяц, ₸', 'inputmode="numeric"', LN.pay || '') + field('lnB', 'Остаток долга, ₸', 'inputmode="numeric"', LN.bal == null ? '' : LN.bal) + '</div><div class="grid2">' + field('lnR', 'Ставка (ГЭСВ), %', 'inputmode="decimal"', LN.rate == null ? '' : LN.rate) + field('lnL', 'Осталось платежей', 'inputmode="numeric"', LN.left || '') + '</div><div class="grid2">' + field('lnD', 'День платежа', 'inputmode="numeric" placeholder="число месяца"', LN.due || '') + field('lnQ', 'Место в очереди', 'inputmode="numeric" placeholder="авто"', LN.q == null ? '' : LN.q) + '</div>' +
+    '<p class="small muted">ГЭСВ есть в договоре и в приложении банка. Место в очереди: 1 — гасить досрочно первым, 0 — только по графику, пусто — приложение решит по ставке.</p>' +
     '<div class="row"><button type="button" class="btn" data-act="lnSave">Сохранить</button>' + (l ? '<button type="button" class="btn danger" data-act="lnDel">Удалить</button>' : '') + '<button type="button" class="btn ghost" data-act="close">Отмена</button></div>');
+}
+function loanView(l) {
+  if (!l) return; LN = clone(l);
+  const sim = debtSim(), base = debtSim(true), e = sim.ends[l.id], e0 = base.ends[l.id], c = l.bal != null ? loanCalc(l, 0) : null, pos = queue(S.settings.loans.filter(isActive)).indexOf(l) + 1, my = p => p ? monthYear(p) : '—';
+  sheet('<h3>' + esc(l.n) + '</h3><div class="card"><div class="lab">Остаток</div><div class="big" style="font-size:34px">' + (l.bal == null ? 'не указан' : esc(money(l.bal))) + '</div><div class="pills"><span class="pill ' + (l.closed || !isActive(l) ? 'ok">закрыт' : pos ? 'warn">в очереди: № ' + pos : '">по графику') + '</span></div></div>' +
+    '<div class="card"><dl class="kv">' + (l.bank ? '<dt>Банк</dt><dd>' + esc(l.bank) + '</dd>' : '') + '<dt>Платёж в месяц</dt><dd>' + esc(money(l.pay || 0)) + '</dd>' + (l.left ? '<dt>Осталось платежей</dt><dd>' + esc(String(l.left)) + '</dd>' : '') + '<dt>Ставка, оценка</dt><dd>' + esc(rateLabel(l)) + '</dd>' + (c && isFinite(c.interest) && c.interest > 0 ? '<dt>Проценты впереди по графику</dt><dd>' + esc(money(l.save > 0 && l.asof && !(l.hist || []).length ? l.save : c.interest)) + '</dd>' : '') + (isActive(l) && l.bal != null ? '<dt>Закроется по графику</dt><dd>' + esc(my(e0)) + '</dd><dt>Закроется по плану</dt><dd>' + esc(my(e)) + '</dd>' : '') + (l.asof ? '<dt>Остаток на дату</dt><dd>' + esc(dayLabel(l.asof)) + '</dd>' : '') + '</dl></div>' +
+    (isActive(l) ? '<div class="row"><button type="button" class="btn fit" data-act="lnAmt" data-k="pay">Внести досрочно</button><button type="button" class="btn sec fit" data-act="lnAmt" data-k="bal">Обновить остаток</button></div>' : '') +
+    '<div class="row r3"><button type="button" class="btn ghost sm" data-act="loan" data-id="' + esc(l.id) + '">Изменить</button>' + (isActive(l) ? '<button type="button" class="btn ghost sm" data-act="lnClose">Погашен</button>' : '<button type="button" class="btn ghost sm" data-act="lnReopen">Вернуть</button>') + '<button type="button" class="btn ghost sm" data-act="close">Готово</button></div>' +
+    ((l.hist || []).length ? '<div class="sect"><h2>Досрочные платежи</h2><div class="group">' + l.hist.slice().reverse().map(x => '<div class="set"><span>' + esc(dayLabel(x.d)) + ' ' + esc(x.d.slice(0, 4)) + '</span><span class="num">' + esc(money(x.a)) + '</span></div>').join('') + '</div></div>' : ''));
+}
+function loanAmt(mode) {
+  const l = loanById(LN.id); if (!l) return; LN.mode = mode;
+  sheet('<h3>' + (mode === 'pay' ? 'Досрочный платёж' : 'Остаток на сегодня') + '</h3><p class="muted">' + esc(l.n) + '. ' + (mode === 'pay' ? 'Сумма уменьшит остаток ' + esc(money(l.bal || 0)) + '. В Kaspi минимальная сумма частичного досрочного погашения кредита наличными равна одному ежемесячному платежу.' : 'Возьми сумму «Погасить досрочно сегодня» из приложения банка.') + '</p>' + field('lnA', 'Сумма, ₸', 'class="amt" inputmode="decimal" placeholder="0"', '') + '<div class="row"><button type="button" class="btn" data-act="lnAmtGo">Сохранить</button><button type="button" class="btn ghost" data-act="close">Отмена</button></div>');
+  setTimeout(() => { const a = $('#lnA'); if (a) a.focus(); }, 60);
+}
+let FX = null;
+function fixedSheet(f) {
+  FX = f ? clone(f) : {id: null, n: '', a: '', c: 'other'};
+  const opts = S.settings.cats.filter(c => c.k === 'exp' || c.k === 'sav').map(c => [c.id, c.n]);
+  sheet('<h3>' + (f ? 'Обязательный расход' : 'Новый обязательный расход') + '</h3>' + field('fxN', 'Название', 'placeholder="Аренда, депозит, подписка"', FX.n) + field('fxA', 'Сумма в месяц, ₸', 'inputmode="numeric"', FX.a || '') + selectF('fxC', 'Категория: по ней приложение находит оплату в операциях', opts, FX.c) + '<div class="row"><button type="button" class="btn" data-act="fxSave">Сохранить</button>' + (f ? '<button type="button" class="btn danger" data-act="fxDel">Удалить</button>' : '') + '<button type="button" class="btn ghost" data-act="close">Отмена</button></div>');
+}
+let ON = null;
+function oneSheet(o) {
+  const cur = curPeriod(), sel = S.cyc && S.cyc >= cur ? S.cyc : focusCycle();
+  ON = o ? clone(o) : {id: null, n: '', a: '', c: 'other', p: sel};
+  const ps = [0, 1, 2, 3, 4, 5].map(k => shiftMonth(cur, k)); if (!ps.includes(ON.p)) ps.unshift(ON.p);
+  sheet('<h3>' + (o ? 'Разовая трата' : 'Новая разовая трата') + '</h3>' + field('onN', 'Название', 'placeholder="Подарок, поездка, техника"', ON.n) + field('onA', 'Сумма, ₸', 'inputmode="numeric"', ON.a || '') + selectF('onC', 'Категория', S.settings.cats.filter(c => c.k === 'exp').map(c => [c.id, c.n]), ON.c) + selectF('onP', 'Из какой зарплаты', ps.map(p => [p, cycTitle(p) + ' ' + p.slice(0, 4)]), ON.p) + '<div class="row"><button type="button" class="btn" data-act="onSave">Сохранить</button>' + (o ? '<button type="button" class="btn danger" data-act="onDel">Удалить</button>' : '') + '<button type="button" class="btn ghost" data-act="close">Отмена</button></div>');
+}
+function accsSheet() {
+  sheet('<h3>Банки и счета</h3><p class="muted">Счёт выбирается при добавлении операции и при загрузке выписки.</p><div class="list">' + S.settings.accounts.map(a => '<div class="set"><span>' + esc(a.n) + '</span><button type="button" class="btn danger sm" data-act="accDel" data-k="' + esc(a.id) + '">Удалить</button></div>').join('') + '</div><div class="row"><button type="button" class="btn" data-act="accAdd">Добавить</button><button type="button" class="btn ghost" data-act="close">Готово</button></div>', true);
+}
+function catsSheet() {
+  const grp = (k, t) => '<div class="lab2">' + t + '</div><div class="list">' + S.settings.cats.filter(c => c.k === k).map(c => '<div class="set"><span style="display:flex;gap:10px;align-items:center">' + catTile(c.id) + esc(c.n) + '</span>' + (DEF_CATS.some(d => d.id === c.id) ? '' : '<button type="button" class="btn danger sm" data-act="catDel" data-k="' + esc(c.id) + '">Удалить</button>') + '</div>').join('') + '</div>';
+  sheet('<h3>Категории</h3><div class="row"><button type="button" class="btn sm" data-act="catAdd" data-k="exp">Новая: расход</button><button type="button" class="btn sm sec" data-act="catAdd" data-k="inc">Новая: доход</button></div>' + grp('exp', 'Расходы') + grp('inc', 'Доходы') + grp('sav', 'Накопления') + '<div class="row"><button type="button" class="btn ghost" data-act="close">Готово</button></div>', true);
 }
 function askName(title, label, cb, extra) { sheet('<h3>' + esc(title) + '</h3>' + field('nmVal', esc(label), '', '') + (extra || '') + '<div class="row"><button type="button" class="btn" data-act="nmSave">Сохранить</button><button type="button" class="btn ghost" data-act="close">Отмена</button></div>'); askName.cb = cb; setTimeout(() => { const i = $('#nmVal'); if (i) i.focus(); }, 60); }
 function confirmSheet(title, text, label, cb) { sheet('<h3>' + esc(title) + '</h3><p>' + esc(text) + '</p><div class="row"><button type="button" class="btn danger" data-act="cfYes">' + esc(label) + '</button><button type="button" class="btn ghost" data-act="close">Отмена</button></div>'); confirmSheet.cb = cb; }
@@ -826,27 +1224,28 @@ async function exportData(kind) {
 }
 async function restoreBackup(file) {
   let raw; try { raw = JSON.parse(await file.text()); } catch (e) { return toast('Это не файл резервной копии.'); }
+  if (raw && raw.app === 'tenge-pult-plan') return confirmSheet('Загрузить личный план?', 'Доход, обязательные расходы, кредиты и план погашения будут заменены данными из файла' + (raw.at ? ' от ' + String(raw.at).slice(0, 10) : '') + '. Операции, правила и портфель не изменятся.', 'Загрузить план', () => applyPlan(raw));
   if (!raw || raw.app !== 'tenge-pult' || !raw.months) return toast('Это не файл резервной копии «Тенге-пульта».');
   confirmSheet('Восстановить из копии?', 'Текущие операции, настройки и портфель будут заменены данными из файла от ' + String(raw.at || '').slice(0, 10) + '.', 'Заменить данные', () => {
     for (const m in S.months) if (!raw.months[m]) { S.months[m] = {tx: {}}; Store.save('months/' + m); }
     for (const m in raw.months) { S.months[m] = raw.months[m]; Store.save('months/' + m); }
     const key = S.settings.finnhub; S.settings = normSettings(raw.settings); if (!S.settings.finnhub) S.settings.finnhub = key || ''; S.settings.onboarded = true; S.rules = raw.rules && raw.rules.map ? raw.rules : {map: {}}; S.pf = normPf(raw.pf);
+    S.month = curPeriod(); S.cyc = null; simReset();
     Store.save('meta/settings'); Store.save('meta/rules'); Store.save('meta/portfolio'); toast('Данные восстановлены.'); render();
   });
 }
 function demoOn() {
   const cur = ym(today()), prev = shiftMonth(cur, -1), day = new Date().getDate(), D = (m, d) => m + '-' + pad(Math.min(d, daysIn(m)));
-  const rows = [[prev, 5, 1050000, 'Зарплата', 'salary', 'ok'], [prev, 6, -150000, 'Погашение кредита', 'loans', 'ok'], [prev, 10, -150000, 'Погашение кредита 2', 'loans', 'ok'], [prev, 7, -38500, 'Magnum Cash&Carry', 'food', 'ok'], [prev, 14, -41200, 'Magnum Cash&Carry', 'food', 'ok'], [prev, 21, -36900, 'Small', 'food', 'ok'], [prev, 9, -12400, 'Yandex Go', 'transport', 'ok'], [prev, 18, -9800, 'Yandex Go', 'transport', 'ok'], [prev, 12, -28600, 'Glovo', 'cafe', 'ok'], [prev, 23, -19400, 'Coffee Boom', 'cafe', 'ok'], [prev, 3, -180000, 'Аренда квартиры', 'home', 'ok'], [prev, 15, -6990, 'Beeline', 'telecom', 'ok'], [prev, 16, -4990, 'Netflix', 'subs', 'ok'], [prev, 25, -64000, 'Technodom', 'shop', 'ok'], [prev, 27, -100000, 'Пополнение депозита', 'invest', 'ok'],
-    [cur, 1, 1050000, 'Зарплата', 'salary', 'ok'], [cur, 2, -150000, 'Погашение кредита', 'loans', 'ok'], [cur, 2, -180000, 'Аренда квартиры', 'home', 'ok'], [cur, 3, -44300, 'Magnum Cash&Carry'], [cur, 4, -8700, 'Yandex Go'], [cur, 4, -23900, 'Glovo'], [cur, 5, -6990, 'Beeline'], [cur, 5, -4990, 'Netflix'], [cur, 5, -15600, 'Europharma'], [cur, 6, -52000, 'Айгерим К.', null, null, 'Перевод'], [cur, 6, -7300, 'Yandex Go'], [cur, 6, -31800, 'Magnum Cash&Carry']];
+  const rows = [[prev, 5, 900000, 'Зарплата', 'salary', 'ok'], [prev, 6, -150000, 'Погашение кредита', 'loans', 'ok'], [prev, 10, -150000, 'Погашение кредита 2', 'loans', 'ok'], [prev, 7, -38500, 'Magnum Cash&Carry', 'food', 'ok'], [prev, 14, -41200, 'Magnum Cash&Carry', 'food', 'ok'], [prev, 21, -36900, 'Small', 'food', 'ok'], [prev, 9, -12400, 'Yandex Go', 'taxi', 'ok'], [prev, 18, -9800, 'Yandex Go', 'taxi', 'ok'], [prev, 12, -28600, 'Glovo', 'delivery', 'ok'], [prev, 23, -19400, 'Coffee Boom', 'coffee', 'ok'], [prev, 3, -180000, 'Аренда квартиры', 'home', 'ok'], [prev, 15, -6990, 'Beeline', 'telecom', 'ok'], [prev, 16, -4990, 'Netflix', 'subs', 'ok'], [prev, 25, -64000, 'Technodom', 'tech', 'ok'], [prev, 27, -100000, 'Пополнение депозита', 'deposit', 'ok'],
+    [cur, 1, 900000, 'Зарплата', 'salary', 'ok'], [cur, 2, -150000, 'Погашение кредита', 'loans', 'ok'], [cur, 2, -180000, 'Аренда квартиры', 'home', 'ok'], [cur, 3, -44300, 'Magnum Cash&Carry'], [cur, 4, -8700, 'Yandex Go'], [cur, 4, -23900, 'Glovo'], [cur, 5, -6990, 'Beeline'], [cur, 5, -4990, 'Netflix'], [cur, 5, -15600, 'Europharma'], [cur, 6, -52000, 'Айгерим К.', null, null, 'Перевод'], [cur, 6, -7300, 'Yandex Go'], [cur, 6, -31800, 'Magnum Cash&Carry']];
   for (const r of rows) { if (r[0] === cur && r[1] > day) continue; let t = {d: D(r[0], r[1]), a: r[2], m: r[3], acc: 'kaspi', demo: 1, src: 'demo'}; if (r[6]) t.op = r[6]; if (r[5]) { t.c = r[4]; t.s = 'ok'; } else t = classify(t); putTx(t); }
-  S.settings.onboarded = true; Store.save('meta/settings'); S.tab = 'overview'; setHash(); toast('Добавлены демо-операции. Удалить их можно одной кнопкой.'); render();
+  S.settings.onboarded = true; Store.save('meta/settings'); S.month = curPeriod(); S.tab = 'overview'; setHash(); toast('Добавлены демо-операции. Удалить их можно одной кнопкой.'); render();
 }
 function demoOff() { for (const m in S.months) { let ch = false; for (const id in S.months[m].tx) if (S.months[m].tx[id].demo) { delete S.months[m].tx[id]; ch = true; } if (ch) Store.save('months/' + m); } render(); }
 
 
 /* ---------- события ---------- */
 const ACT = {
-  tab: el => { S.tab = el.dataset.k; S.catFilter = null; setHash(); render(); window.scrollTo(0, 0); },
   mon: el => { S.month = shiftMonth(S.month, +el.dataset.k); render(); },
   pickMonth: el => { S.month = el.dataset.k; render(); },
   pick: () => { const f = $('#file'); f.value = ''; f.click(); },
@@ -859,7 +1258,6 @@ const ACT = {
   acceptAll: () => { let n = 0; for (const g of inboxGroups()) { const s = g.a[0].g; if (s && cat(s)) { assign(g, s, true, true); n += g.a.length; } } S.undo = null; toast('Принято подсказок для ' + n + ' операций.'); render(); },
   add: () => txSheet(null),
   edit: el => { const t = S.months[el.dataset.m] && S.months[el.dataset.m].tx[el.dataset.id]; if (t) txSheet(Object.assign({id: el.dataset.id}, t)); },
-  edSign: el => { ED.sign = +el.dataset.k; ED.c = null; ED.redraw(); },
   edCat: el => { ED.c = ED.c === el.dataset.k ? null : el.dataset.k; ED.redraw(); },
   edSave: txSave,
   edDel: () => { const t = S.months[ED.om].tx[ED.id], id = ED.id, om = ED.om; delTx(id, om); closeSheet(); toast('Операция удалена.', 'Отменить', () => { putTx(Object.assign({id}, t)); render(); }); render(); },
@@ -874,12 +1272,7 @@ const ACT = {
   prSave: () => { document.querySelectorAll('#sheet input[data-t]').forEach(i => { const v = num(i.value), q = +i.dataset.q; if (v > 0) S.pf.prices[i.dataset.t] = q > 0 ? v / q : v; }); Store.save('meta/portfolio'); closeSheet(); render(); },
   targets: targetsSheet,
   tgSave: () => { const t = {}; let sum = 0; for (const c of CLS) { t[c[0]] = Math.max(0, num($('#tg-' + c[0]).value)); sum += t[c[0]]; } if (Math.abs(sum - 100) > 0.5) return toast('Сумма долей сейчас ' + sum + '. Нужно 100.'); S.pf.targets = t; Store.save('meta/portfolio'); closeSheet(); render(); },
-  loan: el => loanSheet(el.dataset.id ? S.settings.loans.find(l => l.id === el.dataset.id) : null),
-  lnSave: () => { const l = {id: LN.id || uid(), n: $('#lnN').value.trim() || 'Кредит', pay: num($('#lnP').value), bal: num($('#lnB').value) || null, rate: num($('#lnR').value) || null}; const i = S.settings.loans.findIndex(x => x.id === l.id); if (i >= 0) S.settings.loans[i] = l; else S.settings.loans.push(l); Store.save('meta/settings'); closeSheet(); render(); },
-  lnDel: () => { S.settings.loans = S.settings.loans.filter(l => l.id !== LN.id); Store.save('meta/settings'); closeSheet(); render(); },
   incAdd: () => askName('Источник дохода', 'Название', v => { S.settings.income.push({id: uid(), n: v, a: 0}); Store.save('meta/settings'); }),
-  catAdd: () => askName('Новая категория расходов', 'Название', v => { S.settings.cats.splice(S.settings.cats.findIndex(c => c.id === 'other'), 0, {id: 'c' + uid(), n: v, k: 'exp'}); Store.save('meta/settings'); }),
-  accAdd: () => askName('Новый счёт', 'Название: банк, карта или наличные', v => { S.settings.accounts.push({id: 'a' + uid(), n: v}); Store.save('meta/settings'); }),
   nmSave: () => { const v = $('#nmVal').value.trim(); if (!v) return toast('Введи название.'); askName.cb(v); closeSheet(); render(); },
   rules: () => sheet('<h3>Правила автокатегорий</h3><div class="list">' + Object.entries(S.rules.map).map(e => '<div class="set"><span>' + esc(e[0].slice(1)) + ' → ' + esc(catName(e[1])) + '</span><button type="button" class="btn danger sm" data-act="ruleDel" data-k="' + esc(e[0]) + '">Удалить</button></div>').join('') + '</div><div class="row"><button type="button" class="btn ghost" data-act="close">Закрыть</button></div>'),
   ruleDel: el => { delete S.rules.map[el.dataset.k]; Store.save('meta/rules'); ACT.rules(); render(); },
@@ -897,7 +1290,6 @@ const CHG = {
 };
 
 Object.assign(ACT, {
-  tab: el => { S.tab = el.dataset.k; S.catFilter = null; setHash(); render(); window.scrollTo(0, 0); },
   plus: plusSheet, triage: openTriage, onboard: onboard, budgets: budgetsSheet,
   pick: () => { closeSheet(); const f = $('#file'); f.value = ''; f.click(); },
   retry: () => Store.flush(),
@@ -913,6 +1305,90 @@ Object.assign(ACT, {
   catOps: el => { S.catFilter = el.dataset.k; S.filter = 'all'; S.tab = 'ops'; setHash(); render(); window.scrollTo(0, 0); }
 });
 Object.assign(CHG, { finnhub: el => { S.settings.finnhub = el.value.trim(); Store.save('meta/settings'); } });
+/* Отметка строки в чек-листе зарплаты. Платёж по графику и досрочный платёж сразу меняют остатки кредитов;
+   прежние значения сохраняются в отметке, поэтому повторное нажатие возвращает всё как было. */
+function toggleLine(p, id) {
+  const D = S.settings.debt, done = D.done[p] = D.done[p] || {}, snap = l => ({id: l.id, bal: l.bal, asof: l.asof || null, left: l.left == null ? null : l.left, closed: l.closed || null});
+  if (done[id]) {
+    const r = done[id];
+    for (const b of r.undo || []) { const l = loanById(b.id); if (!l) continue; l.bal = b.bal; l.asof = b.asof; l.left = b.left; l.closed = b.closed; l.hist = (l.hist || []).filter(x => x.k !== p + '|' + id); }
+    if (id === 'r') D.cushion = Math.max(0, (+D.cushion || 0) - (+r.a || 0));
+    delete done[id]; if (!Object.keys(done).length) delete D.done[p];
+    simReset(); Store.save('meta/settings'); return null;
+  }
+  freezeCycle(p);
+  const line = commitments(p, stats(p)).list.find(x => x.id === id); if (!line) return null;
+  const rec = {a: line.a, at: today()}, closedNow = [];
+  if (line.kind === 'sched') {
+    rec.undo = [];
+    for (const l of S.settings.loans) {
+      if (!isActive(l) || l.bal == null || bankOf(l) !== line.bank) continue;
+      const due = dueDate(l, p); if ((l.first && l.first > due) || (l.asof && l.asof >= due)) continue;
+      rec.undo.push(snap(l));
+      const months = Math.max(0, Math.min(3, dayDiff(l.asof || today(), due) / 30)), b = +l.bal * Math.pow(1 + loanR(l), months), pay = +l.pay > 0 ? (b - +l.pay <= +l.pay * 0.03 ? b : +l.pay) : 0;
+      l.bal = round2(b - pay); l.asof = due; if (+l.left > 0) l.left = +l.left - 1;
+      if (l.bal <= 0.5) { l.bal = 0; l.closed = today(); closedNow.push(l.n); }
+    }
+  } else if (line.kind === 'extra') {
+    rec.undo = []; rec.t = []; let rest = line.a;
+    for (const l of queue(S.settings.loans.filter(isActive))) {
+      if (rest <= 0.5) break; const a = Math.min(rest, +l.bal); if (!(a > 0)) continue;
+      rec.undo.push(snap(l)); l.bal = round2(+l.bal - a); rest -= a; (l.hist = l.hist || []).push({d: today(), a: round2(a), k: p + '|' + id});
+      const cl = l.bal <= 0.5; if (cl) { l.bal = 0; l.closed = today(); closedNow.push(l.n); }
+      rec.t.push({id: l.id, n: l.n, a: round2(a), closed: cl});
+    }
+  } else if (line.kind === 'reserve') D.cushion = (+D.cushion || 0) + line.a;
+  done[id] = rec; simReset(); Store.save('meta/settings');
+  return closedNow;
+}
+Object.assign(ACT, {
+  tick: el => { const y = window.scrollY, closed = toggleLine(el.dataset.p, el.dataset.k); render(); window.scrollTo(0, y); if (closed && closed.length) toast('Закрыт: ' + closed.join(', ') + '. Минус один кредит.'); },
+  cyc: el => { const cur = curPeriod(), nx = shiftMonth(S.cyc || focusCycle(), +el.dataset.k); S.cyc = nx < cur ? cur : nx; const y = window.scrollY; render(); window.scrollTo(0, y); },
+  cycPick: el => { S.cyc = el.dataset.k; render(); const c = $('.cyc'); if (c) c.scrollIntoView({block: 'start'}); window.scrollBy(0, -12); },
+  accOps: el => { S.accFilter = el.dataset.k; S.catFilter = null; S.filter = 'all'; S.tab = 'ops'; setHash(); render(); window.scrollTo(0, 0); },
+  accF: el => { S.accFilter = el.dataset.k === '*' ? null : el.dataset.k; render(); },
+  tab: el => { S.tab = el.dataset.k; S.catFilter = null; S.accFilter = null; closeSheet(); setHash(); render(); window.scrollTo(0, 0); },
+  edAcc: el => { ED.acc = el.dataset.k; ED.redraw(); },
+  edAll: () => { ED.all = true; ED.redraw(); },
+  edSign: el => { ED.sign = +el.dataset.k; ED.c = null; ED.all = false; ED.redraw(); },
+  loan: el => loanSheet(el.dataset.id ? loanById(el.dataset.id) : null),
+  loanView: el => loanView(loanById(el.dataset.id)),
+  lnSave: () => {
+    const v = id => $('#' + id).value.trim(), nv = id => v(id) === '' ? null : num(v(id)), old = LN.id ? loanById(LN.id) : null;
+    const l = normLoan(Object.assign({}, old || {}, {id: LN.id || uid(), n: v('lnN') || 'Кредит', bank: v('lnK'), pay: num(v('lnP')), bal: nv('lnB'), rate: nv('lnR'), left: nv('lnL'), due: nv('lnD'), q: nv('lnQ')}));
+    if (!old || +old.bal !== +l.bal) l.asof = today();
+    if (l.bal != null && l.bal > 0.5) l.closed = null;
+    const i = S.settings.loans.findIndex(x => x.id === l.id); if (i >= 0) S.settings.loans[i] = l; else S.settings.loans.push(l);
+    simReset(); Store.save('meta/settings'); closeSheet(); render();
+  },
+  lnDel: () => confirmSheet('Удалить кредит?', 'Кредит «' + LN.n + '» исчезнет из списка и из плана. Если он погашен, лучше отметить его закрытым: так сохранится история.', 'Удалить', () => { S.settings.loans = S.settings.loans.filter(l => l.id !== LN.id); simReset(); Store.save('meta/settings'); render(); }),
+  lnAmt: el => loanAmt(el.dataset.k),
+  lnAmtGo: () => {
+    const l = loanById(LN.id), a = num($('#lnA').value); if (!l) return closeSheet(); if (!(a > 0)) return toast('Укажи сумму больше нуля.');
+    if (planOn()) freezeCycle(curPeriod());
+    if (LN.mode === 'pay') { const pay = Math.min(a, +l.bal || a); l.bal = round2(Math.max(0, (+l.bal || 0) - pay)); (l.hist = l.hist || []).push({d: today(), a: round2(pay)}); } else { l.bal = round2(a); l.asof = today(); }
+    const cl = l.bal <= 0.5; if (cl) { l.bal = 0; l.closed = today(); }
+    simReset(); Store.save('meta/settings'); closeSheet(); render(); toast(cl ? 'Закрыт: ' + l.n + '. Минус один кредит.' : 'Остаток: ' + money(l.bal) + '.');
+  },
+  lnClose: () => { const l = loanById(LN.id); if (!l) return; if (planOn()) freezeCycle(curPeriod()); l.closed = today(); simReset(); Store.save('meta/settings'); closeSheet(); render(); toast('Закрыт: ' + l.n + '.'); },
+  lnReopen: () => { const l = loanById(LN.id); if (!l) return; l.closed = null; simReset(); Store.save('meta/settings'); closeSheet(); render(); },
+  fixed: el => fixedSheet(el.dataset.id ? S.settings.fixed.find(f => f.id === el.dataset.id) : null),
+  fxSave: () => { const f = {id: FX.id || uid(), n: $('#fxN').value.trim() || 'Расход', a: num($('#fxA').value), c: $('#fxC').value}, i = S.settings.fixed.findIndex(x => x.id === f.id); if (!(f.a > 0)) return toast('Укажи сумму больше нуля.'); if (i >= 0) S.settings.fixed[i] = f; else S.settings.fixed.push(f); simReset(); Store.save('meta/settings'); closeSheet(); render(); },
+  fxDel: () => { S.settings.fixed = S.settings.fixed.filter(f => f.id !== FX.id); simReset(); Store.save('meta/settings'); closeSheet(); render(); },
+  one: el => oneSheet(el.dataset.id ? S.settings.debt.oneoff.find(o => o.id === el.dataset.id) : null),
+  onSave: () => { const D = S.settings.debt, o = {id: ON.id || uid(), n: $('#onN').value.trim() || 'Разовая трата', a: num($('#onA').value), c: $('#onC').value, p: $('#onP').value}, i = D.oneoff.findIndex(x => x.id === o.id); if (!(o.a > 0)) return toast('Укажи сумму больше нуля.'); if (i >= 0) D.oneoff[i] = o; else D.oneoff.push(o); simReset(); Store.save('meta/settings'); closeSheet(); render(); },
+  onDel: () => { const D = S.settings.debt; D.oneoff = D.oneoff.filter(o => o.id !== ON.id); simReset(); Store.save('meta/settings'); closeSheet(); render(); },
+  certGo: certGo,
+  accs: accsSheet, cats: catsSheet,
+  accAdd: () => askName('Новый банк или счёт', 'Название: банк, карта или наличные', v => { S.settings.accounts.push({id: 'a' + uid(), n: v}); Store.save('meta/settings'); }),
+  accDel: el => { const id = el.dataset.k, n = allTx().filter(t => t.acc === id).length; if (S.settings.accounts.length < 2) return toast('Нужен хотя бы один счёт.'); if (n) return toast('По этому счёту есть операции: ' + n + '. Сначала перенеси их на другой счёт.'); S.settings.accounts = S.settings.accounts.filter(a => a.id !== id); Store.save('meta/settings'); accsSheet(); render(); },
+  catAdd: el => { const k = el.dataset.k === 'inc' ? 'inc' : 'exp'; askName(k === 'inc' ? 'Новая категория доходов' : 'Новая категория расходов', 'Название', v => { const c = {id: 'c' + uid(), n: v, k}, i = S.settings.cats.findIndex(x => x.id === (k === 'inc' ? 'income' : 'other')); S.settings.cats.splice(i < 0 ? S.settings.cats.length : i, 0, c); Store.save('meta/settings'); }); },
+  catDel: el => { const id = el.dataset.k, n = allTx().filter(t => t.c === id).length; if (n) return toast('В этой категории есть операции: ' + n + '. Сначала смени у них категорию.'); S.settings.cats = S.settings.cats.filter(c => c.id !== id); for (const k in S.rules.map) if (S.rules.map[k] === id) delete S.rules.map[k]; Store.save('meta/settings'); Store.save('meta/rules'); catsSheet(); render(); }
+});
+Object.assign(CHG, {
+  payday: el => { const v = Math.round(num(el.value)); S.settings.payday = v >= 2 && v <= 28 ? v : 1; S.month = curPeriod(); S.cyc = null; simReset(); Store.save('meta/settings'); render(); if (v > 28) toast('День зарплаты можно задать от 1 до 28.'); },
+  living: el => { S.settings.living = Math.max(0, num(el.value)); simReset(); Store.save('meta/settings'); render(); }
+});
 document.addEventListener('click', e => {
   if (e.target.id === 'sheet') return closeSheet();
   const el = e.target.closest('[data-act]'); if (!el) return;
@@ -928,7 +1404,7 @@ document.addEventListener('change', e => {
 let qT = null;
 document.addEventListener('input', e => { if (e.target.dataset && e.target.dataset.inp === 'q') { S.q = e.target.value; clearTimeout(qT); qT = setTimeout(() => { render(); const i = $('#q'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 350); } });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#sheet').hidden) closeSheet(); });
-document.addEventListener('visibilitychange', () => { if (document.hidden) Store.flush(); else if (S.ready) { autoQuotes(); snapshot(); } });
+document.addEventListener('visibilitychange', () => { if (document.hidden) Store.flush(); else if (S.ready) { autoQuotes(); snapshot(); const c = curPeriod(); if (S.curSeen !== c) { if (S.month === S.curSeen) S.month = c; S.cyc = null; S.curSeen = c; } if (planOn()) freezeCycle(c); if (!S.triage && $('#sheet').hidden) render(); } });
 window.addEventListener('pagehide', () => Store.flush());
 window.addEventListener('hashchange', () => { const h = (location.hash || '').slice(1); if (TABS.some(t => t[0] === h) && h !== S.tab) { S.tab = h; render(); } });
 

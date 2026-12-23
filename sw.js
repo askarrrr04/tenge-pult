@@ -1,5 +1,5 @@
 // Офлайн-кэш приложения. При изменении файлов увеличь номер версии, чтобы телефон забрал обновление.
-const CACHE = 'tenge-pult-v1';
+const CACHE = 'tenge-pult-v2';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 const EXTRA = ['pdf.min.js', 'pdf.worker.min.js', 'xlsx.full.min.js'];
 self.addEventListener('install', e => {
